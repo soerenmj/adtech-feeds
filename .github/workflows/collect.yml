@@ -1,0 +1,30 @@
+name: Saml feeds
+on:
+  schedule:
+    # Hverdage, UTC. Digesten kører 11:56 dansk tid; flere forsøg, fordi GitHub kan være forsinket.
+    - cron: "41 7,8 * * 1-5"
+    - cron: "11 9 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["collect.py", "sources.json", ".github/workflows/**"]
+permissions:
+  contents: write
+concurrency: collect
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python collect.py
+      - name: Gem data
+        run: |
+          git config user.name "adtech-feeds"
+          git config user.email "adtech-feeds@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Feeds $(date -u +%FT%H:%MZ)"
+          git pull --rebase -q && git push -q

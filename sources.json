@@ -1,0 +1,39 @@
+{
+ "feeds": [
+  ["AdExchanger", "https://www.adexchanger.com/feed/"],
+  ["Digiday", "https://digiday.com/feed/"],
+  ["AdTechRadar", "https://adtechradar.com/feed/"],
+  ["Marketecture", "https://news.marketecture.tv/feed"],
+  ["ExchangeWire", "https://www.exchangewire.com/feed/"],
+  ["PPC Land", "https://ppc.land/feed/"],
+  ["The Current", "https://www.thecurrent.com/news-sitemap.xml"],
+  ["Adtech Today", "https://adtechtoday.com/feed/"],
+  ["tipsheet.ai (tips)", "https://tipsheet.ai/feed/"],
+  ["Google Publisher Tag release notes", "https://developers.google.com/static/publisher-tag/feeds/release-notes-rss.xml"],
+  ["Google Ads & Commerce", "https://blog.google/products/ads-commerce/rss/"],
+  ["Prebid.org", "https://prebid.org/feed/"],
+  ["IAB Tech Lab", "https://iabtechlab.com/feed/"],
+  ["IAB Europe", "https://iabeurope.eu/feed/"],
+  ["noyb", "https://noyb.eu/en/feed"],
+  ["Search Engine Land", "https://searchengineland.com/feed"],
+  ["Press Gazette", "https://pressgazette.co.uk/feed/"],
+  ["Beet.TV", "https://beet.tv/feed"],
+  ["Orchestra", "https://orchestra.dk/feed/"],
+  ["Journalisten", "https://www.journalisten.dk/feed/"],
+  ["Kampanje", "https://www.kampanje.com/rss/"],
+  ["Pixalate (leverandør)", "https://www.pixalate.com/blog/rss.xml"],
+  ["Magnite (leverandør, i stacken)", "https://www.magnite.com/feed/"],
+  ["Index Exchange (leverandør, i stacken)", "https://www.indexexchange.com/feed/"],
+  ["TripleLift (leverandør)", "https://triplelift.com/feed/"],
+  ["OpenX (leverandør)", "https://www.openx.com/feed/"],
+  ["Sovrn (leverandør)", "https://www.sovrn.com/feed/"]
+ ],
+ "watch_links": [
+  ["tipsheet.ai arkiv", "https://tipsheet.ai/archive/", "^https://tipsheet\\.ai/(?!feed|archive|tag|category|author|page|wp-|about|contact|privacy|terms|subscribe|news/)[^/]+/[^/?#]+/?$"]
+ ],
+ "watch_text": [
+  ["Google Ad Manager release notes", "https://support.google.com/admanager/answer/179039?hl=en"],
+  ["Ad Manager policy change log", "https://support.google.com/admanager/answer/9385069?hl=en"],
+  ["DV360: kommende ændringer", "https://support.google.com/displayvideo/answer/17598940?hl=en"]
+ ]
+}
