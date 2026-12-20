@@ -44,6 +44,7 @@ def allowed(url):
 def clean(s, n=None):
     s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s*The post .{3,250}? (?:first appeared|appeared first) on .*$", "", s)
     return s if not n or len(s) <= n else s[:n].rsplit(" ", 1)[0] + "…"
 
 
@@ -197,7 +198,7 @@ def main():
             if i["url"] in seen:
                 continue
             seen.add(i["url"])
-            text = "" if i["text"] == i["title"] else i["text"]
+            text = "" if i["text"] == i["title"] or name in src["title_only"] else i["text"]
             rows.append(f'- {i["date"].astimezone(CPH):%d/%m %H:%M} | {i["title"]} | {i["url"]}' + (f' | {text}' if text else ""))
         total += len(rows)
         if rows:

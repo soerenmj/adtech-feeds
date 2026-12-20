@@ -1,4 +1,5 @@
 {
+ "title_only": ["PPC Land"],
  "feeds": [
   ["AdExchanger", "https://www.adexchanger.com/feed/"],
   ["Digiday", "https://digiday.com/feed/"],
