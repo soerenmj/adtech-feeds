@@ -4,7 +4,11 @@ on:
     # Hverdage, UTC. Digesten kører 11:56 dansk tid; flere forsøg, fordi GitHub kan være forsinket.
     - cron: "41 7,8 * * 1-5"
     - cron: "11 9 * * 1-5"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: "Vindue i timer (tom = automatisk)"
+        default: ""
   push:
     branches: [main]
     paths: ["collect.py", "sources.json", ".github/workflows/**"]
@@ -21,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python collect.py
+        env:
+          HOURS: ${{ inputs.hours }}
       - name: Gem data
         run: |
           git config user.name "adtech-feeds"

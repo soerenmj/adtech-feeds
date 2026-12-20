@@ -62,7 +62,12 @@ def when(s):
 
 
 def parse_feed(raw):
-    root = ET.fromstring(raw.lstrip())
+    raw = raw.lstrip()
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:  # ugyldige tegn eller løse &-tegn i feedet
+        t = re.sub(r"[^\t\n\r\x20-\uD7FF\uE000-\uFFFD\U00010000-\U0010FFFF]", "", raw.decode("utf-8", "replace"))
+        root = ET.fromstring(re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", t).encode())
     tag = lambda e: e.tag.rsplit("}", 1)[-1].lower()
     out = []
     for e in root.iter():
@@ -158,7 +163,7 @@ def watch(entries, results, state, now, failed, extract):
 def main():
     src = json.load(open("sources.json"))
     now = datetime.now(timezone.utc)
-    hours = 76 if now.astimezone(CPH).weekday() == 0 else 28
+    hours = int(os.environ.get("HOURS") or 0) or (76 if now.astimezone(CPH).weekday() == 0 else 28)
     since = now - timedelta(hours=hours)
     every = src["feeds"] + src["watch_links"] + src["watch_text"]
     with ThreadPoolExecutor(8) as ex:
@@ -172,7 +177,7 @@ def main():
             try:
                 items = parse_feed(raw)
             except Exception as e:
-                err = f"kunne ikke læses: {type(e).__name__}"
+                err = f"kunne ikke læses: {str(e)[:60]}; starter med {raw[:40]!r}"
         if err:
             failed.append((name, err))
             continue
@@ -223,6 +228,8 @@ def main():
             "uden datoer: " + (", ".join(undated) or "ingen") + "\n")
     body = "\n\n".join(blocks) or "Ingen nye artikler i vinduet."
     body += "\n\n## Ændringer på sider uden feed\n" + ("\n".join(w) or "Ingen ændringer siden sidst.")
+    json.dump({"generated": now.isoformat(timespec="seconds"), "feeds_i_alt_og_i_vindue": stats, "fejl": failed},
+              open("data/stats.json", "w"), ensure_ascii=False, indent=1)
     open("data/latest.md", "w").write(head + "\n" + body + "\n")
     print(head)
     for k, v in stats.items():
