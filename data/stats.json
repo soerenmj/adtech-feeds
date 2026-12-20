@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:53:32+00:00",
+ "generated": "2026-12-20T16:55:44+00:00",
  "feeds_i_alt_og_i_vindue": {
   "AdExchanger": [
    10,
@@ -26,11 +26,7 @@
    2
   ],
   "The Current": [
-   0,
-   0
-  ],
-  "Adtech Today": [
-   1000,
+   2,
    0
   ],
   "tipsheet.ai (tips)": [
@@ -73,10 +69,6 @@
    10,
    0
   ],
-  "Journalisten": [
-   10,
-   0
-  ],
   "Kampanje": [
    38,
    0
@@ -108,8 +100,16 @@
  },
  "fejl": [
   [
+   "Adtech Today",
+   "kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\\n<html lang=\"en\">\\n<head>\\n'"
+  ],
+  [
    "Search Engine Land",
    "HTTPError: HTTP Error 403: Forbidden"
+  ],
+  [
+   "Journalisten",
+   "RemoteDisconnected: Remote end closed connection without response"
   ]
  ]
 }
