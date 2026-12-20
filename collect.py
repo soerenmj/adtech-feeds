@@ -61,7 +61,7 @@ def when(s):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
-def parse_feed(raw):
+def parse_feed(raw, n=EXCERPT):
     raw = raw.lstrip()
     try:
         root = ET.fromstring(raw)
@@ -86,7 +86,7 @@ def parse_feed(raw):
             out.append({"title": clean(f.get("title"), 250) or link, "url": link,
                         "date": when(f.get("pubdate") or f.get("published") or f.get("date")
                                      or f.get("publication_date") or f.get("updated") or f.get("lastmod")),
-                        "text": clean(f.get("description") or f.get("summary"), EXCERPT)})
+                        "text": clean(f.get("description") or f.get("summary") or (f.get("content") if n > EXCERPT else ""), n)})
     if not out and tag(root) not in ("rss", "feed", "rdf", "urlset"):
         raise ValueError("ikke et feed")
     return out
@@ -169,13 +169,14 @@ def main():
     with ThreadPoolExecutor(8) as ex:
         results = {r[0][1]: r for r in ex.map(fetch, every)}
 
-    failed, undated, blocks, total = [], [], [], 0
+    failed, undated, notes, blocks, total = [], [], [], [], 0
     stats = {}
     for name, url in src["feeds"]:
         _, raw, err = results[url]
         if not err:
             try:
-                items = parse_feed(raw)
+                # GPT-noterne er Googles egne korte ændringslister og tages med i længere form
+                items = parse_feed(raw, 1200 if "release notes" in name else EXCERPT)
             except Exception as e:
                 err = f"kunne ikke læses: {str(e)[:60]}; starter med {raw[:40]!r}"
         if err:
@@ -186,6 +187,10 @@ def main():
         hit = [i for i in items if i["date"] and lim <= i["date"] <= now + timedelta(hours=12)]
         if items and not any(i["date"] for i in items):
             undated.append(name)
+        if not items:
+            notes.append(f"{name} (feedet var tomt)")
+        elif len(hit) == len(items) and len(items) > 1:
+            notes.append(f"{name} (hele feedet er i vinduet, ældre artikler kan mangle)")
         stats[name] = [len(items), len(hit)]
         seen, rows = set(), []
         for i in sorted(hit, key=lambda x: x["date"], reverse=True):
@@ -225,7 +230,8 @@ def main():
     head = (f"# Ad tech-feeds\ndate: {now.astimezone(CPH):%Y-%m-%d}\ngenerated: {now.astimezone(CPH):%Y-%m-%d %H:%M}\n"
             f"window_from: {since.astimezone(CPH):%Y-%m-%d %H:%M}\nitems: {total}\n"
             "ikke hentet: " + ("; ".join(f"{n} ({e})" for n, e in failed) or "ingen") + "\n"
-            "uden datoer: " + (", ".join(undated) or "ingen") + "\n")
+            "uden datoer: " + (", ".join(undated) or "ingen") + "\n"
+            "bemærk: " + ("; ".join(notes) or "intet") + "\n")
     body = "\n\n".join(blocks) or "Ingen nye artikler i vinduet."
     body += "\n\n## Ændringer på sider uden feed\n" + ("\n".join(w) or "Ingen ændringer siden sidst.")
     json.dump({"generated": now.isoformat(timespec="seconds"), "feeds_i_alt_og_i_vindue": stats, "fejl": failed},
