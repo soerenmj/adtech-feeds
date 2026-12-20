@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-20
-generated: 2026-12-20 17:52
-window_from: 2026-12-19 13:52
+generated: 2026-12-20 17:53
+window_from: 2026-12-19 13:53
 items: 3
-ikke hentet: Adtech Today (kunne ikke læses: ParseError); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Journalisten (RemoteDisconnected: Remote end closed connection without response)
+ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 
 ## PPC Land
