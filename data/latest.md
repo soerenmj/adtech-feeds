@@ -1,8 +1,8 @@
 # Ad tech-feeds
 date: 2026-12-22
-generated: 2026-12-22 10:24
-window_from: 2026-12-21 06:24
-items: 149
+generated: 2026-12-22 10:53
+window_from: 2026-12-21 06:53
+items: 155
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
@@ -11,7 +11,6 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 - 22/12 07:15 | Building The ‘Fully Realized’ Ad Stack | https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/ | The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John…
 - 22/12 06:03 | Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs | https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/ | Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta.
 - 21/12 07:00 | Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist | https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/ | When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles…
-- 21/12 06:35 | Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits | https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/ | Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms…
 
 ## Digiday
 - 22/12 06:01 | WTF is Global Privacy Control, and why did Apple just build it into Safari | https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.
@@ -32,6 +31,15 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 - 21/12 10:00 | Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk | https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/ | In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai.
 
 ## PPC Land
+- 22/12 10:51 | Best dress or best payer? Researchers sue Zalando to test its algorithm | https://ppc.land/best-dress-or-best-payer-researchers-sue-zalando-to-test-its-algorithm/
+- 22/12 10:49 | Brussels wants a human being to do the firing | https://ppc.land/brussels-wants-a-human-being-to-do-the-firing/
+- 22/12 10:46 | Game: Every bold forecast hides a quieter bet about who survives | https://ppc.land/game-every-bold-forecast-hides-a-quieter-bet-about-who-survives/
+- 22/12 10:44 | Brazilian scam drama logs more Netflix hours than Cameron Diaz's No. 1 film | https://ppc.land/brazilian-scam-drama-logs-more-netflix-hours-than-cameron-diazs-no-1-film/
+- 22/12 10:41 | EA's boss gets a second job: running Saudi Arabia's games group | https://ppc.land/eas-boss-gets-a-second-job-running-saudi-arabias-games-group/
+- 22/12 10:39 | 'No limits' had limits: Base44 to narrow its AI app builder claims | https://ppc.land/no-limits-had-limits-base44-to-narrow-its-ai-app-builder-claims/
+- 22/12 10:36 | Fortnite's winners now keep their guns and land in someone else's match | https://ppc.land/fortnites-winners-now-keep-their-guns-and-land-in-someone-elses-match/
+- 22/12 10:35 | Big Brother draws 20,276 complaints as Ofcom's 2026 total more than doubles | https://ppc.land/big-brother-draws-20-276-complaints-as-ofcoms-2026-total-more-than-doubles/
+- 22/12 10:33 | Amazon loses 41-8 as New York votes to license delivery depots | https://ppc.land/amazon-loses-41-8-as-new-york-votes-to-license-delivery-depots/
 - 22/12 10:20 | Mistral 5 is free to run, until revenue passes $1bn | https://ppc.land/mistral-5-is-free-to-run-until-revenue-passes-1bn/
 - 22/12 10:19 | Norway fines dating firm Social Garden NOK 140,000 over members' photos | https://ppc.land/norway-fines-dating-firm-social-garden-nok-140-000-over-members-photos/
 - 22/12 10:18 | Magnite flexes its fee ad by ad, a practice it faulted Google for | https://ppc.land/magnite-flexes-its-fee-ad-by-ad-a-practice-it-faulted-google-for/
@@ -112,8 +120,6 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 - 21/12 07:01 | Marvel films stream 12% more in the US with no new title added in 2026 | https://ppc.land/marvel-films-stream-12-more-in-the-us-with-no-new-title-added-in-2026/
 - 21/12 06:59 | UMG sues Ryze and Jovani over music in hundreds of brand social posts | https://ppc.land/umg-sues-ryze-and-jovani-over-music-in-hundreds-of-brand-social-posts/
 - 21/12 06:57 | Perion's only rival bidder exits, leaving Affle's $11.70 offer alone | https://ppc.land/perions-only-rival-bidder-exits-leaving-affles-11-70-offer-alone/
-- 21/12 06:32 | Google pulls Cloud post saying far fewer people click through to sources | https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/
-- 21/12 06:25 | Google post admitting AI answers cut clicks vanishes as Hochul vetoes bills | https://ppc.land/google-post-admitting-ai-answers-cut-clicks-vanishes-as-hochul-vetoes-bills/
 
 ## The Current
 - 21/12 14:06 | Consequences of the privacy patchwork: Advertising’s “tariff” challenge | https://www.thecurrent.com/opinion/op-ed-kevin-lee-privacy-patchwork-advertising-tariff
@@ -134,7 +140,6 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 - 21/12 17:02 | Mars Snacking Reviews Creative Agency Roster For Kellanova Brands | https://adtechtoday.com/mars-snacking-reviews-creative-agency-roster-for-kellanova-brands/ | Mars Snacking has initiated a global creative agency review covering several brands acquired through Kellanova, including Pop-Tarts, Eggo and Rice Krispies Treats. The review, managed by MediaSense,…
 - 21/12 16:56 | Google Sets New Commerce Audiences Advertising Policy From January 2027 | https://adtechtoday.com/google-sets-new-commerce-audiences-advertising-policy-from-january-2027/ | Google will introduce a standalone advertising policy for Commerce Audiences across Google Ads and Display & Video 360 (DV360) from 18 January 2027. The update will formalise existing programme…
 - 21/12 16:47 | Stanley Lifestyles Appoints Rahul Pahwa As Chief Marketing Officer | https://adtechtoday.com/stanley-lifestyles-appoints-rahul-pahwa-as-chief-marketing-officer/ | Stanley Lifestyles has appointed Rahul Pahwa as its Chief Marketing Officer (CMO), bringing him into the company’s leadership team after an 11-year association with WPP. Pahwa will oversee the…
-- 21/12 06:52 | Anu Raj: Finance Marketing Doesn’t Have to Be Serious | https://adtechtoday.com/anu-raj-financial-marketing-serious/ | Mahindra Finance's Anu Raj on why financial services marketing doesn't have to be serious to be credible, storytelling, trust in Bharat and her 2027 prediction.
 
 ## tipsheet.ai (tips)
 - 22/12 06:01 | Stagwell leans into ads for agents | https://tipsheet.ai/news/stagwell-agentic-advertising/ | Agency holding company Stagwell is treating AI agents as a distinct advertising audience, alongside humans. With a new Mobian integration, Stagwell’s agencies and clients can now buy Agent Ads…
@@ -143,6 +148,7 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 - 14/12 01:00 | Week of December 14, 2026 | https://developers.google.com/publisher-tag/release-notes?utm_source=feed&utm_medium=rss#2026-12-14 | Change Added two new Publisher Console warnings, SLOT_LOCATION_HIDDEN and SLOT_LOCATION_NOT_IN_DOM , which are logged when GPT cannot determine an ad slot's page position at request time because the slot (or an ancestor container) is hidden with CSS display: none or is missing from the DOM. This change is strictly diagnostic and does not alter ad serving behavior. Missing slot location signals can reduce buyer demand and fill. To resolve these warnings, ensure slot containers exist in the DOM before requesting ads, keep pre-render wrappers in layout using visibility: hidden or configure PageSettingsConfig.collapseDiv instead of hiding containers with display: none , and use SizeMappingBuilder to suppress ad requests for inactive responsive breakpoints.
 
 ## Press Gazette
+- 22/12 10:48 | Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI | https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/ | Google Cloud blog post went against tech giant's own guidance on search.
 - 21/12 18:49 | Samsung closes default news app and directs users to Google Discover | https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover/ | Samsung News lasted under two years in the UK.
 - 21/12 17:14 | DC Thomson profit up and revenue flat in year to March 2026 | https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026/ | Scottish publisher's small revenue rise in year to 31 March 2026 attributed to IT services acquisition.
 - 21/12 13:24 | Journalism job cuts in 2026 tracked: Techcrunch, Business Insider and People Inc | https://pressgazette.co.uk/news/journalism-job-cuts-in-2026-updates/ | Press Gazette rolling updates on redundancies made in 2026.
@@ -163,7 +169,7 @@ bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 
 ## Kampanje
 - 22/12 10:20 | Har tapt nesten 120 millioner på fem år | https://www.kampanje.com/premium/har-tapt-nesten-120-millioner-pa-fem-ar/1052216
-- 22/12 09:29 | Blir strategidirektør i Dagens Næringsliv | https://www.kampanje.com/medier/blir-ny-strategidirektor-i-dn/1052201 | Marit Tronier Halvorsen (40) blir strategiredaktør i Dagens Næringsliv og en del av DNs redaktørgruppe.
+- 22/12 09:29 | Blir strategiredaktør i Dagens Næringsliv | https://www.kampanje.com/medier/blir-ny-strategidirektor-i-dn/1052201 | Marit Tronier Halvorsen (40) blir strategiredaktør i Dagens Næringsliv og en del av DNs redaktørgruppe.
 - 22/12 08:03 | - Litt deilig at ingen sitter på fasiten lenger | https://www.kampanje.com/premium/litt-deilig-at-ingen-sitter-pa-fasiten-lenger/1051737 | Møt daglig leder i Schibsted Partnerstudio, Mikaela Folkestad, i «Sju slag».
 - 22/12 07:30 | Aksjeplukkere satser på ekstremroing | https://www.kampanje.com/markedsforing/aksjeplukkere-satser-pa-ekstremroing/1051913 | Pengefondet Delphi inngår samarbeid med rolag.
 - 22/12 07:17 | TV-selskap setter fart med nytt reklamebyrå | https://www.kampanje.com/premium/rikstv-setter-fart-med-nytt-reklamebyra/1052033 | TV-distributøren har valgt Morgenstern som ny reklamepartner.
