@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T10:03:45+00:00",
+ "generated": "2026-12-22T08:29:41+00:00",
  "feeds_i_alt_og_i_vindue": {
   "AdExchanger": [
    10,
-   3
+   5
   ],
   "Digiday": [
    15,
-   4
+   9
   ],
   "AdTechRadar": [
    10,
@@ -15,7 +15,7 @@
   ],
   "Marketecture": [
    20,
-   0
+   1
   ],
   "ExchangeWire": [
    10,
@@ -23,15 +23,15 @@
   ],
   "PPC Land": [
    100,
-   100
+   70
   ],
   "The Current": [
    2,
-   0
+   2
   ],
   "tipsheet.ai (tips)": [
    10,
-   1
+   2
   ],
   "Google Publisher Tag release notes": [
    87,
@@ -59,11 +59,19 @@
   ],
   "Press Gazette": [
    10,
-   2
+   5
   ],
   "Beet.TV": [
    25,
    2
+  ],
+  "Orchestra": [
+   10,
+   0
+  ],
+  "Kampanje": [
+   37,
+   17
   ],
   "Pixalate (leverandør)": [
    6,
@@ -71,7 +79,7 @@
   ],
   "Magnite (leverandør, i stacken)": [
    10,
-   0
+   1
   ],
   "Index Exchange (leverandør, i stacken)": [
    10,
@@ -100,16 +108,8 @@
    "HTTPError: HTTP Error 403: Forbidden"
   ],
   [
-   "Orchestra",
-   "HTTPError: HTTP Error 454: "
-  ],
-  [
    "Journalisten",
    "RemoteDisconnected: Remote end closed connection without response"
-  ],
-  [
-   "Kampanje",
-   "HTTPError: HTTP Error 403: Forbidden"
   ]
  ]
 }

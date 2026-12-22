@@ -1,31 +1,103 @@
 # Ad tech-feeds
-date: 2026-12-21
-generated: 2026-12-21 11:03
-window_from: 2026-12-18 07:03
-items: 117
-ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Orchestra (HTTPError: HTTP Error 454: ); Journalisten (RemoteDisconnected: Remote end closed connection without response); Kampanje (HTTPError: HTTP Error 403: Forbidden)
+date: 2026-12-22
+generated: 2026-12-22 09:29
+window_from: 2026-12-21 05:29
+items: 119
+ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Journalisten (RemoteDisconnected: Remote end closed connection without response)
 uden datoer: ingen
-bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
+bemærk: The Current (hele feedet er i vinduet, ældre artikler kan mangle)
 
 ## AdExchanger
+- 22/12 07:15 | Building The ‘Fully Realized’ Ad Stack | https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/ | The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John…
+- 22/12 06:03 | Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs | https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/ | Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta.
 - 21/12 07:00 | Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist | https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/ | When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles…
 - 21/12 06:35 | Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits | https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/ | Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms…
 - 21/12 06:03 | Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads | https://www.adexchanger.com/daily-news-roundup/monday-21122026/ | Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too.
 
 ## Digiday
+- 22/12 06:01 | WTF is Global Privacy Control, and why did Apple just build it into Safari | https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.
+- 22/12 06:01 | Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets? | https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.
+- 22/12 06:01 | How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years | https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.
+- 22/12 06:01 | The 3 biggest AI decisions marketers made in 2026 | https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.
+- 21/12 19:51 | Advertisers are shifting from what consumers did to what households are likely to do next | https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds.…
 - 21/12 06:01 | Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss | https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.
 - 21/12 06:01 | Media Buying Briefing: Agency leaders predict what to expect in 2027 | https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.
 - 21/12 06:01 | The YouTube view count change is yet another reminder to ditch vanity metrics | https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Earlier this year, YouTube changed how it counts views. CPMs dropped and the creator economy is still catching up.
 - 21/12 06:01 | Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control | https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | How brands and agencies are reshaping the programmatic supply chain.
 
 ## AdTechRadar
-- 19/12 12:22 | Meta Will Use Muse to Personalize Ads Across Its Apps | https://adtechradar.com/2026/12/19/meta-muse-ad-personalization/ | Muse is getting an ad use case. On Friday, Meta introduced Interests, a new connector that allows Muse…
+- 22/12 01:52 | Supermicro Runs Nvidia Ads on X Amid Scrutiny | https://adtechradar.com/2026/12/21/supermicro-nvidia-ads-x/ | Awkward timing for Supermicro’s advertising. The server maker is running at least two paid ad campaigns on X…
+
+## Marketecture
+- 21/12 14:30 | When AI Stops Waiting for Instructions | https://news.marketecture.tv/p/when-ai-stops-waiting-for-instructions | What an executive assistant from the 1980s can teach us about working with the next generation of AI.
 
 ## ExchangeWire
+- 21/12 15:00 | 2027 Predictions: Publishing – A Changing Landscape | https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/ | In our latest 2027 prediction piece, an expert panel looks at the biggest challenges facing publishers in the year ahead, and how they can turn them into opportunities…
 - 21/12 10:00 | Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk | https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/ | In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai.
-- 18/12 13:40 | 2027 Predictions: What Does AI Mean for Creativity? | https://www.exchangewire.com/blog/2026/12/18/2027-predictions-what-does-ai-mean-for-creativity/ | Our predictions series continues, looking at creativity in the AI age. Let's see what our experts expect over the next 12 months...
 
 ## PPC Land
+- 22/12 09:28 | GTA VI lifts a 2015 Carly Rae Jepsen song 1,438% in a week, Luminate finds | https://ppc.land/gta-vi-lifts-a-2015-carly-rae-jepsen-song-1-438-in-a-week-luminate-finds/
+- 22/12 09:22 | New Zealand's first accredited digital photo ID arrives on phones at NZ$70 | https://ppc.land/new-zealands-first-accredited-digital-photo-id-arrives-on-phones-at-nz-70/
+- 22/12 09:19 | Alberta's 500GB breach came from a test system holding real people's data | https://ppc.land/albertas-500gb-breach-came-from-a-test-system-holding-real-peoples-data/
+- 22/12 09:18 | Treasury blocks 8 firms and people who kept scam compounds wired and guarded | https://ppc.land/treasury-blocks-8-firms-and-people-who-kept-scam-compounds-wired-and-guarded/
+- 22/12 09:16 | NYT and Ziff Davis say ChatGPT copied their work 48,000 times | https://ppc.land/nyt-and-ziff-davis-say-chatgpt-copied-their-work-48-000-times/
+- 22/12 09:14 | Wise Music sues Anthropic and Suno, seeking up to $875m for songs | https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/
+- 22/12 09:01 | USA TODAY Co. sues Florida firm selling plaques of its newspaper awards | https://ppc.land/usa-today-co-sues-florida-firm-selling-plaques-of-its-newspaper-awards/
+- 22/12 08:59 | Roblox directors face Delaware suit over $800m in insider stock sales | https://ppc.land/roblox-directors-face-delaware-suit-over-800m-in-insider-stock-sales/
+- 22/12 08:57 | Florida agrees to permanent block on six social media rules for 49 firms | https://ppc.land/florida-agrees-to-permanent-block-on-six-social-media-rules-for-49-firms/
+- 22/12 08:54 | Cloudflare's 340 data centers learn to count together | https://ppc.land/cloudflares-340-data-centers-learn-to-count-together/
+- 22/12 08:53 | Last call on Fire TV: Amazon sets alcohol ad hours in nine countries | https://ppc.land/last-call-on-fire-tv-amazon-sets-alcohol-ad-hours-in-nine-countries/
+- 22/12 08:51 | Amazon opens audiobook ads to authors in eight more countries | https://ppc.land/amazon-opens-audiobook-ads-to-authors-in-eight-more-countries/
+- 22/12 08:49 | Amazon's free ride for audiobook ads on Audible ends January 18 | https://ppc.land/amazons-free-ride-for-audiobook-ads-on-audible-ends-january-18/
+- 22/12 08:48 | Amazon gives its old DSP campaign builder until the end of March | https://ppc.land/amazon-gives-its-old-dsp-campaign-builder-until-the-end-of-march/
+- 22/12 08:46 | LinkedIn profiles get a bookshelf, stocked only by Spotify | https://ppc.land/linkedin-profiles-get-a-bookshelf-stocked-only-by-spotify/
+- 22/12 08:44 | Amazon's interactive TV ads now run on phones, ready or not | https://ppc.land/amazons-interactive-tv-ads-now-run-on-phones-ready-or-not/
+- 22/12 08:42 | TikTok Shop's invite-only warehouse perk can take 5 full containers to join | https://ppc.land/tiktok-shops-invite-only-warehouse-perk-can-take-5-full-containers-to-join/
+- 22/12 08:41 | TikTok says no pixel needed. Its help pages add conditions | https://ppc.land/tiktok-says-no-pixel-needed-its-help-pages-add-conditions/
+- 22/12 08:39 | Amazon's local TV ads cross the Atlantic, postcode by postcode | https://ppc.land/amazons-local-tv-ads-cross-the-atlantic-postcode-by-postcode/
+- 22/12 07:33 | OpenAI bars ChatGPT ads near debt and eviction talk; Congress passes chip bill | https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/
+- 21/12 23:59 | House votes 331-0 to make China seek a US license to rent AI chips | https://ppc.land/house-votes-331-0-to-make-china-seek-a-us-license-to-rent-ai-chips/
+- 21/12 23:57 | OpenAI bars ads beside debt and eviction talk, even when it isn't personal | https://ppc.land/openai-bars-ads-beside-debt-and-eviction-talk-even-when-it-isnt-personal/
+- 21/12 22:50 | Samsung kills its news app and points 3.3m UK readers to Google | https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/
+- 21/12 22:39 | Old YouTube collabs will resurface on partners' channel pages in January | https://ppc.land/old-youtube-collabs-will-resurface-on-partners-channel-pages-in-january/
+- 21/12 22:38 | Character.AI's buyer gets the chats but can't read them without asking | https://ppc.land/character-ais-buyer-gets-the-chats-but-cant-read-them-without-asking/
+- 21/12 22:37 | Google says AI isn't great at these questions. It answers them anyway | https://ppc.land/google-says-ai-isnt-great-at-these-questions-it-answers-them-anyway/
+- 21/12 22:11 | Is it just us? Google Analytics now checks with Google Trends | https://ppc.land/is-it-just-us-google-analytics-now-checks-with-google-trends/
+- 21/12 22:09 | YouTube's German subscription FAQ leaves out the 2,000-channel cap | https://ppc.land/youtubes-german-subscription-faq-leaves-out-the-2-000-channel-cap/
+- 21/12 22:08 | CFPB loses 38% of its staff as GAO finds no one tracks the scam fallout | https://ppc.land/cfpb-loses-38-of-its-staff-as-gao-finds-no-one-tracks-the-scam-fallout/
+- 21/12 22:06 | TAURON urges customers to lock their ID numbers after possible data theft | https://ppc.land/tauron-urges-customers-to-lock-their-id-numbers-after-possible-data-theft/
+- 21/12 22:05 | Jurassic Park gets a headset: Peacock puts 20-plus 3D films on Meta Quest | https://ppc.land/jurassic-park-gets-a-headset-peacock-puts-20-plus-3d-films-on-meta-quest/
+- 21/12 22:04 | Netflix wins two World Cups at a price 2026's ad sales would not cover | https://ppc.land/netflix-wins-two-world-cups-at-a-price-2026s-ad-sales-would-not-cover/
+- 21/12 22:02 | Anthropic will block Claude from AI research it still does itself | https://ppc.land/anthropic-will-block-claude-from-ai-research-it-still-does-itself/
+- 21/12 22:00 | Eurostar says passports are safe. Trip details are another matter | https://ppc.land/eurostar-says-passports-are-safe-trip-details-are-another-matter/
+- 21/12 21:59 | Senate votes to require a US license before China can rent AI chips | https://ppc.land/senate-votes-to-require-a-us-license-before-china-can-rent-ai-chips/
+- 21/12 21:55 | GTA VI arrived on BAFTA's last eligible day and leads its longlist with 12 | https://ppc.land/gta-vi-arrived-on-baftas-last-eligible-day-and-leads-its-longlist-with-12/
+- 21/12 21:53 | Buy the storage, keep the shows: Apple TV joins iCloud+ in Malaysia | https://ppc.land/buy-the-storage-keep-the-shows-apple-tv-joins-icloud-in-malaysia/
+- 21/12 21:52 | Nolan's The Odyssey makes 7 of 12 Oscar shortlists, the most of any film | https://ppc.land/nolans-the-odyssey-makes-7-of-12-oscar-shortlists-the-most-of-any-film/
+- 21/12 21:50 | Seven Championship clubs keep betting shirts as minister cites club finances | https://ppc.land/seven-championship-clubs-keep-betting-shirts-as-minister-cites-club-finances/
+- 21/12 21:49 | ASA tells MPs Black Friday ad complaints more than doubled to 150 | https://ppc.land/asa-tells-mps-black-friday-ad-complaints-more-than-doubled-to-150/
+- 21/12 21:47 | Albertsons pays $2.15m to end Washington BOGO case, with no shopper refunds | https://ppc.land/albertsons-pays-2-15m-to-end-washington-bogo-case-with-no-shopper-refunds/
+- 21/12 21:31 | Alphabet booked $7.3bn of EU profit, and $6.2bn of it landed in Ireland | https://ppc.land/alphabet-booked-7-3bn-of-eu-profit-and-6-2bn-of-it-landed-in-ireland/
+- 21/12 21:28 | UK ticket bill holds resale platforms to ten tickets per seller per event | https://ppc.land/uk-ticket-bill-holds-resale-platforms-to-ten-tickets-per-seller-per-event-2/
+- 21/12 21:27 | UK ticket bill holds resale platforms to ten tickets per seller per event | https://ppc.land/uk-ticket-bill-holds-resale-platforms-to-ten-tickets-per-seller-per-event/
+- 21/12 21:25 | BT keeps TalkTalk despite four CMA competition findings | https://ppc.land/bt-keeps-talktalk-despite-four-cma-competition-findings/
+- 21/12 21:23 | Sky's £1.6bn ITV deal faces a streaming test as UK rewrites merger law | https://ppc.land/skys-1-6bn-itv-deal-faces-a-streaming-test-as-uk-rewrites-merger-law/
+- 21/12 21:22 | Meta used a dead child's photo for Muse. UK data law doesn't apply | https://ppc.land/meta-used-a-dead-childs-photo-for-muse-uk-data-law-doesnt-apply/
+- 21/12 21:20 | German top court sends LAION's 5.85bn-image dataset case to EU judges | https://ppc.land/german-top-court-sends-laions-5-85bn-image-dataset-case-to-eu-judges/
+- 21/12 21:19 | Can 95,000 consumers sue the boss? Germany's top court asks the EU | https://ppc.land/can-95-000-consumers-sue-the-boss-germanys-top-court-asks-the-eu/
+- 21/12 21:17 | MPs ask Anthropic back on February 2 after two refusals to share report | https://ppc.land/mps-ask-anthropic-back-on-february-2-after-two-refusals-to-share-report/
+- 21/12 21:15 | MPs want a legal backstop to keep creative abuse watchdog CIISA funded | https://ppc.land/mps-want-a-legal-backstop-to-keep-creative-abuse-watchdog-ciisa-funded/
+- 21/12 21:14 | £150 BBC fee only adds up if 1 in 5 non-payers pay, MPs warn | https://ppc.land/150-bbc-fee-only-adds-up-if-1-in-5-non-payers-pay-mps-warn/
+- 21/12 21:12 | Asked about December, Britain answers with January: 38 of 50 AI pledges met | https://ppc.land/asked-about-december-britain-answers-with-january-38-of-50-ai-pledges-met/
+- 21/12 21:11 | Seven UK departments clear civil servants to use AI agents | https://ppc.land/seven-uk-departments-clear-civil-servants-to-use-ai-agents/
+- 21/12 21:10 | MoD names its four Navy influencers, from HardestGeezer to Syndicate | https://ppc.land/mod-names-its-four-navy-influencers-from-hardestgeezer-to-syndicate/
+- 21/12 21:08 | AppLovin exits Delaware for Nevada on the say of 10% of its shares | https://ppc.land/applovin-exits-delaware-for-nevada-on-the-say-of-10-of-its-shares/
+- 21/12 20:58 | Google AI Overviews double to 54.8% of US desktop searches, Comscore finds | https://ppc.land/google-ai-overviews-double-to-54-8-of-us-desktop-searches-comscore-finds/
+- 21/12 20:56 | 121 Walmart drivers haul wreaths to veterans' graves in 15 states | https://ppc.land/121-walmart-drivers-haul-wreaths-to-veterans-graves-in-15-states/
+- 21/12 20:55 | Attain puts 15 million shoppers' purchase data inside Exa's agent search | https://ppc.land/attain-puts-15-million-shoppers-purchase-data-inside-exas-agent-search/
+- 21/12 20:52 | Amazon lets Instinct in, three months after shutting Muse out | https://ppc.land/amazon-lets-instinct-in-three-months-after-shutting-muse-out/
+- 21/12 20:51 | The New York Times lets freelancers back into Photoshop, AI switched off | https://ppc.land/the-new-york-times-lets-freelancers-back-into-photoshop-ai-switched-off/
+- 21/12 20:50 | LG Channels to test Nielsen AI that turns TV shows into short clips | https://ppc.land/lg-channels-to-test-nielsen-ai-that-turns-tv-shows-into-short-clips/
 - 21/12 07:04 | US holiday vinyl sales climb 9.6% while CDs slip, Luminate data shows | https://ppc.land/us-holiday-vinyl-sales-climb-9-6-while-cds-slip-luminate-data-shows/
 - 21/12 07:02 | After a $1bn FTC deal, EFF wants Google's AI off switch for everyone | https://ppc.land/after-a-1bn-ftc-deal-eff-wants-googles-ai-off-switch-for-everyone/
 - 21/12 07:01 | Marvel films stream 12% more in the US with no new title added in 2026 | https://ppc.land/marvel-films-stream-12-more-in-the-us-with-no-new-title-added-in-2026/
@@ -34,115 +106,53 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 21/12 06:32 | Google pulls Cloud post saying far fewer people click through to sources | https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/
 - 21/12 06:25 | Google post admitting AI answers cut clicks vanishes as Hochul vetoes bills | https://ppc.land/google-post-admitting-ai-answers-cut-clicks-vanishes-as-hochul-vetoes-bills/
 - 21/12 06:20 | Game: An awards brand earns most when it lends its name out | https://ppc.land/game-an-awards-brand-earns-most-when-it-lends-its-name-out/
-- 21/12 00:01 | Wyden revives a ban on targeted ads with 17 days left in Congress | https://ppc.land/wyden-revives-a-ban-on-targeted-ads-with-17-days-left-in-congress/
-- 20/12 23:59 | FTC sticks to $370 breach-report cost despite $850-an-hour objections | https://ppc.land/ftc-sticks-to-370-breach-report-cost-despite-850-an-hour-objections/
-- 20/12 23:56 | Google faces Gemini student data suit days after $1bn FTC penalty | https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/
-- 20/12 23:55 | Authenticlick co-founder's firm sues Amazon over 4 click-fraud patents | https://ppc.land/authenticlick-co-founders-firm-sues-amazon-over-4-click-fraud-patents/
-- 20/12 23:54 | TikTok loses bid to escape North Carolina's teen addiction suit | https://ppc.land/tiktok-loses-bid-to-escape-north-carolinas-teen-addiction-suit/
-- 20/12 23:52 | Missouri sues TikTok over 100,000 accounts it says belong to under-13s | https://ppc.land/missouri-sues-tiktok-over-100-000-accounts-it-says-belong-to-under-13s/
-- 20/12 23:50 | Cisco drops OpenDNS in Belgium rather than block pirate football | https://ppc.land/cisco-drops-opendns-in-belgium-rather-than-block-pirate-football/
-- 20/12 23:49 | Google drops its SerpApi lawsuit after 363 days and two dismissals | https://ppc.land/google-drops-its-serpapi-lawsuit-after-363-days-and-two-dismissals/
-- 20/12 23:45 | Post and Courier and 48 other publishers sue Microsoft and OpenAI | https://ppc.land/post-and-courier-and-48-other-publishers-sue-microsoft-and-openai/
-- 20/12 23:36 | Ad-heavy sites drive 15% fewer sales, Jounce finds in Chrome data | https://ppc.land/ad-heavy-sites-drive-15-fewer-sales-jounce-finds-in-chrome-data/
-- 20/12 23:34 | Disney pays $1.5m more to close its Character.ai deal at once | https://ppc.land/disney-pays-1-5m-more-to-close-its-character-ai-deal-at-once/
-- 20/12 23:33 | One question, a million answers: how Google counted the people on the sofa | https://ppc.land/one-question-a-million-answers-how-google-counted-the-people-on-the-sofa/
-- 20/12 23:29 | DuckDuckGo asks to see Google's 79-page search licence before the judge rules | https://ppc.land/duckduckgo-asks-to-see-googles-79-page-search-licence-before-the-judge-rules/
-- 20/12 23:26 | AJC and CyberWell point antisemitism tracking at 600 million Spanish speakers | https://ppc.land/ajc-and-cyberwell-point-antisemitism-tracking-at-600-million-spanish-speakers/
-- 20/12 23:22 | IAB Tech Lab's VAST 4.4.1 puts interactive ad code inside the video tag | https://ppc.land/iab-tech-labs-vast-4-4-1-puts-interactive-ad-code-inside-the-video-tag/
-- 20/12 23:21 | Apple loses bid to delay Illinois faceprints trial set for April 12, 2027 | https://ppc.land/apple-loses-bid-to-delay-illinois-faceprints-trial-set-for-april-12-2027/
-- 20/12 23:20 | X loses bid for every Media Matters donor's name and home address | https://ppc.land/x-loses-bid-for-every-media-matters-donors-name-and-home-address/
-- 20/12 23:18 | Index Exchange keeps Netric as its Nordic and Baltic seller until 2031 | https://ppc.land/index-exchange-keeps-netric-as-its-nordic-and-baltic-seller-until-2031/
-- 20/12 23:17 | At least nine school districts sue Meta on a single day in December | https://ppc.land/at-least-nine-school-districts-sue-meta-on-a-single-day-in-december/
-- 20/12 23:14 | Ahrefs loses rankings past position 30 as Google walls off page four | https://ppc.land/ahrefs-loses-rankings-past-position-30-as-google-walls-off-page-four/
-- 20/12 23:12 | Express Online Training pays A$12m over 'pay only when you pass' ads | https://ppc.land/express-online-training-pays-a-12m-over-pay-only-when-you-pass-ads/
-- 20/12 23:10 | Aldi supplier Perfection Fresh fined A$12m over vegetable price fixing | https://ppc.land/aldi-supplier-perfection-fresh-fined-a-12m-over-vegetable-price-fixing/
-- 20/12 23:09 | Hochul kills New York's surveillance pricing ban, leaving NYC's in place | https://ppc.land/hochul-kills-new-yorks-surveillance-pricing-ban-leaving-nycs-in-place/
-- 20/12 23:08 | Character.AI's buyer faces state rules covering 190 million accounts | https://ppc.land/character-ais-buyer-faces-state-rules-covering-190-million-accounts/
-- 20/12 23:07 | Ad groups lose €700,000-a-day bid to halt Apple's tracking prompt | https://ppc.land/ad-groups-lose-eur700-000-a-day-bid-to-halt-apples-tracking-prompt/
-- 20/12 23:05 | New Jersey lawmakers cut data broker fine from $50,000 to $500 a record | https://ppc.land/new-jersey-lawmakers-cut-data-broker-fine-from-50-000-to-500-a-record/
-- 20/12 23:04 | Dutch watchdog sets nine conditions before a school can switch on Gemini | https://ppc.land/dutch-watchdog-sets-nine-conditions-before-a-school-can-switch-on-gemini/
-- 20/12 23:02 | Cookie vendors can answer for missing consent, Germany's top court rules | https://ppc.land/cookie-vendors-can-answer-for-missing-consent-germanys-top-court-rules/
-- 20/12 23:01 | Hochul blocks New York health privacy bill again after 155 groups backed it | https://ppc.land/hochul-blocks-new-york-health-privacy-bill-again-after-155-groups-backed-it/
-- 20/12 23:00 | NCPCR draft would ban personalised ads for India's under-18s | https://ppc.land/ncpcr-draft-would-ban-personalised-ads-for-indias-under-18s/
-- 20/12 22:57 | Mozambique bill treats everyone under 18 as a child for data consent | https://ppc.land/mozambique-bill-treats-everyone-under-18-as-a-child-for-data-consent/
-- 20/12 22:56 | Click-fraud patent owner sues Meta and Amazon as 3 of its 5 patents expire | https://ppc.land/click-fraud-patent-owner-sues-meta-and-amazon-as-3-of-its-5-patents-expire/
-- 20/12 22:55 | Google's retailer audiences come with a leash from January 18 | https://ppc.land/googles-retailer-audiences-come-with-a-leash-from-january-18/
-- 20/12 22:53 | Muse chat summaries head to Instagram, with ads no earlier than March 31 | https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/
-- 20/12 22:52 | Thinking Machines' new voice AI trails five rivals on the index it cites | https://ppc.land/thinking-machines-new-voice-ai-trails-five-rivals-on-the-index-it-cites/
-- 20/12 22:50 | Suspected North Korean hackers took $8bn of 2026's record $10bn crypto haul | https://ppc.land/suspected-north-korean-hackers-took-8bn-of-2026s-record-10bn-crypto-haul/
-- 20/12 22:49 | Google ties DV360 retailer audiences to the retailer's site from January 18 | https://ppc.land/google-ties-dv360-retailer-audiences-to-the-retailers-site-from-january-18/
-- 20/12 22:48 | One HTML attribute gives Vision Pro spatial photos a button nobody else sees | https://ppc.land/one-html-attribute-gives-vision-pro-spatial-photos-a-button-nobody-else-sees/
-- 20/12 22:45 | UK to consult on AI replicas of performers' voices and faces | https://ppc.land/uk-to-consult-on-ai-replicas-of-performers-voices-and-faces/
-- 20/12 22:44 | UK's ban on unlicensed betting sponsors stops short of social media | https://ppc.land/uks-ban-on-unlicensed-betting-sponsors-stops-short-of-social-media/
-- 20/12 22:43 | Clarity forecasts 100x agentic commerce by 2027 and gives no baseline | https://ppc.land/clarity-forecasts-100x-agentic-commerce-by-2027-and-gives-no-baseline/
-- 20/12 22:41 | Two UK ministries put £7.8m into Meta and YouTube ads in three years | https://ppc.land/two-uk-ministries-put-7-8m-into-meta-and-youtube-ads-in-three-years/
-- 20/12 22:39 | OpenAI wants to write the campaign and sell the ad slot too | https://ppc.land/openai-wants-to-write-the-campaign-and-sell-the-ad-slot-too/
-- 20/12 22:37 | Commerce blocks exports to 47 firms over AI chip diversion | https://ppc.land/commerce-blocks-exports-to-47-firms-over-ai-chip-diversion/
-- 20/12 22:35 | Google's Mueller says over 60% of his site traffic arrives with no source | https://ppc.land/googles-mueller-says-over-60-of-his-site-traffic-arrives-with-no-source/
-- 20/12 22:33 | Former OpenAI and Anthropic staff swear safety rules bent before launches | https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/
-- 20/12 22:31 | Google Finance reaches the iPhone 175 days after its Android app | https://ppc.land/google-finance-reaches-the-iphone-175-days-after-its-android-app/
-- 20/12 22:30 | Spotify caps personal audio imports at 10 hours free, 100 hours Premium | https://ppc.land/spotify-caps-personal-audio-imports-at-10-hours-free-100-hours-premium/
-- 20/12 22:29 | SerpApi's open-source job hunter drops 544 claims its AI couldn't prove | https://ppc.land/serpapis-open-source-job-hunter-drops-544-claims-its-ai-couldnt-prove/
-- 20/12 22:27 | ExchangeWire's 2027 calls: OpenAI buys WPP, or OpenAI goes bust | https://ppc.land/exchangewires-2027-calls-openai-buys-wpp-or-openai-goes-bust/
-- 20/12 22:25 | Safari ends 18 years of handing web animations to Core Animation | https://ppc.land/safari-ends-18-years-of-handing-web-animations-to-core-animation/
-- 20/12 22:24 | Beyond the 30-second spot: Kochava maps the CTV ad units buyers overlook | https://ppc.land/beyond-the-30-second-spot-kochava-maps-the-ctv-ad-units-buyers-overlook/
-- 20/12 22:22 | Google's ad budget model left part of the budget unspent until November | https://ppc.land/googles-ad-budget-model-left-part-of-the-budget-unspent-until-november/
-- 20/12 22:18 | IAB Tech Lab's OpenProposal 1.0 gives AI ad agents 43 fields to agree on | https://ppc.land/iab-tech-labs-openproposal-1-0-gives-ai-ad-agents-43-fields-to-agree-on/
-- 20/12 17:34 | Google Cloud wants AI crawlers fed 2KB of Markdown, not 150KB of HTML | https://ppc.land/google-cloud-wants-ai-crawlers-fed-2kb-of-markdown-not-150kb-of-html/
-- 20/12 17:27 | Social media takes half of new ad money as Britain keeps ads off the BBC | https://ppc.land/social-media-takes-half-of-new-ad-money-as-britain-keeps-ads-off-the-bbc/
-- 19/12 11:45 | Half the ad market's new money goes to social media, WARC figures show | https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/
-- 19/12 11:43 | Ofcom tells platforms named in drug-rape cases to review their safeguards | https://ppc.land/ofcom-tells-platforms-named-in-drug-rape-cases-to-review-their-safeguards/
-- 19/12 11:42 | Three seconds of fame is over, TikTok tells brands in its 2027 forecast | https://ppc.land/three-seconds-of-fame-is-over-tiktok-tells-brands-in-its-2027-forecast/
-- 19/12 11:41 | Blackburn and Blumenthal want a kids' online safety law before January 3 | https://ppc.land/blackburn-and-blumenthal-want-a-kids-online-safety-law-before-january-3/
-- 19/12 11:39 | Schiff bill would let one official decide copyright claims of up to $30,000 | https://ppc.land/schiff-bill-would-let-one-official-decide-copyright-claims-of-up-to-30-000/
-- 19/12 11:36 | Hire the team, license the tech: FTC and DOJ want a merger filing | https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/
-- 19/12 11:34 | Amazon ads with AI-made people need a California label from January 1 | https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/
-- 19/12 11:32 | AliExpress faces September 2027 deadline to fix what cost it €550m | https://ppc.land/aliexpress-faces-september-2027-deadline-to-fix-what-cost-it-eur550m/
-- 19/12 11:31 | AT&T pays 43 states $59m over breaches that hit nearly every wireless user | https://ppc.land/at-t-pays-43-states-59m-over-breaches-that-hit-nearly-every-wireless-user/
-- 19/12 11:30 | Not on the playground: Sweden's privacy regulator eyes a smart glasses ban | https://ppc.land/not-on-the-playground-swedens-privacy-regulator-eyes-a-smart-glasses-ban/
-- 19/12 11:25 | Microsoft: AI political video network with 7m followers chased ad money | https://ppc.land/microsoft-ai-political-video-network-with-7m-followers-chased-ad-money/
-- 19/12 11:22 | Ofcom tells platforms to remove three newly illegal kinds of porn now | https://ppc.land/ofcom-tells-platforms-to-remove-three-newly-illegal-kinds-of-porn-now/
-- 19/12 11:19 | Brazil's Congress approves a 22-member committee for AI and data protection | https://ppc.land/brazils-congress-approves-a-22-member-committee-for-ai-and-data-protection/
-- 19/12 11:16 | OpenAI says agents, not chat, now make 76% of its enterprise AI output | https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/
-- 19/12 11:15 | 83% of 11-year-olds own a smartphone. Britain wants primary pupils to wait | https://ppc.land/83-of-11-year-olds-own-a-smartphone-britain-wants-primary-pupils-to-wait/
-- 19/12 11:13 | France's second try at an under-15 social media ban targets infinite scroll | https://ppc.land/frances-second-try-at-an-under-15-social-media-ban-targets-infinite-scroll/
-- 19/12 11:11 | No ads, no opt-out: Britain's £150 plan for the BBC | https://ppc.land/no-ads-no-opt-out-britains-150-plan-for-the-bbc/
-- 19/12 11:09 | Japan lists halting creator pay among election safeguards for YouTube and X | https://ppc.land/japan-lists-halting-creator-pay-among-election-safeguards-for-youtube-and-x/
-- 19/12 11:08 | France's TV regulator says YouTube takes the ad money TV is losing | https://ppc.land/frances-tv-regulator-says-youtube-takes-the-ad-money-tv-is-losing/
-- 19/12 11:07 | Kelly bill would let federal examiners halt AI model training for 72 hours | https://ppc.land/kelly-bill-would-let-federal-examiners-halt-ai-model-training-for-72-hours/
-- 19/12 11:06 | EU sets rules for the 93 groups whose takedown notices jump the queue | https://ppc.land/eu-sets-rules-for-the-93-groups-whose-takedown-notices-jump-the-queue/
-- 19/12 11:05 | TikTok gives Stories a Close Friends list, eight years after Instagram | https://ppc.land/tiktok-gives-stories-a-close-friends-list-eight-years-after-instagram/
-- 19/12 11:03 | Walmart turns its creators into a paid ad product, starting with P&G | https://ppc.land/walmart-turns-its-creators-into-a-paid-ad-product-starting-with-p-g/
-- 19/12 11:02 | Google Shopping portfolios inherit lower ROAS targets from January 18 | https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/
-- 19/12 11:01 | Closed for good, still on the map: Google says removal may take time | https://ppc.land/closed-for-good-still-on-the-map-google-says-removal-may-take-time/
-- 19/12 10:55 | Google bills its full-duplex voice AI $0.09 a minute, silence included | https://ppc.land/google-bills-its-full-duplex-voice-ai-0-09-a-minute-silence-included/
-- 19/12 10:53 | House Democrats want AI agents to say up front whose side they're on | https://ppc.land/house-democrats-want-ai-agents-to-say-up-front-whose-side-theyre-on/
-- 19/12 10:52 | Proton VPN faces fines over LaLiga lists it says land after the whistle | https://ppc.land/proton-vpn-faces-fines-over-laliga-lists-it-says-land-after-the-whistle/
-- 19/12 10:49 | Speechify blocks clones of 1,622 officials' voices after senator's inquiry | https://ppc.land/speechify-blocks-clones-of-1-622-officials-voices-after-senators-inquiry/
-- 19/12 10:48 | Troy Carter bill would force AI firms to put invisible tags on AI images | https://ppc.land/troy-carter-bill-would-force-ai-firms-to-put-invisible-tags-on-ai-images/
-- 19/12 10:46 | Canada's Lawful Access Act lets cabinet order six months of metadata storage | https://ppc.land/canadas-lawful-access-act-lets-cabinet-order-six-months-of-metadata-storage/
-- 19/12 10:44 | Gemini helped make 1.5bn Google ad assets in Q3, up more than sevenfold | https://ppc.land/gemini-helped-make-1-5bn-google-ad-assets-in-q3-up-more-than-sevenfold/
-- 19/12 10:42 | Jay Pharoah voices Tupac's CG character in SEGA's Stranger Than Heaven | https://ppc.land/jay-pharoah-voices-tupacs-cg-character-in-segas-stranger-than-heaven/
-- 19/12 10:41 | Not on Game Pass, Modern Warfare 4 gets a free 72-hour Xbox window | https://ppc.land/not-on-game-pass-modern-warfare-4-gets-a-free-72-hour-xbox-window/
-- 19/12 10:40 | ZDF opens Beethoven's 200th anniversary with a 23-year-old TikTok pianist | https://ppc.land/zdf-opens-beethovens-200th-anniversary-with-a-23-year-old-tiktok-pianist/
-- 19/12 10:39 | Final Fantasy X at 25: Kitase recalls a late swap of color for resolution | https://ppc.land/final-fantasy-x-at-25-kitase-recalls-a-late-swap-of-color-for-resolution/
+
+## The Current
+- 21/12 14:06 | Consequences of the privacy patchwork: Advertising’s “tariff” challenge | https://www.thecurrent.com/opinion/op-ed-kevin-lee-privacy-patchwork-advertising-tariff
+- 21/12 14:02 | O’Keeffe’s and Crispin on how long-lasting relationships fuel better creativity | https://www.thecurrent.com/marketing/okeeffes-and-crispin-on-how-long-lasting-relationships-fuel-better-creativity
 
 ## tipsheet.ai (tips)
+- 22/12 06:01 | Stagwell leans into ads for agents | https://tipsheet.ai/news/stagwell-agentic-advertising/ | Agency holding company Stagwell is treating AI agents as a distinct advertising audience, alongside humans. With a new Mobian integration, Stagwell’s agencies and clients can now buy Agent Ads…
 - 21/12 06:01 | Meta’s ad play for Muse | https://tipsheet.ai/news/meta-interests-connector/ | “Meta will use Muse to inform ads on Facebook and Instagram. Just a little late Friday item from the social network.” (Dec. 18) – Ad Age’s Garett Sloane on LinkedIn Meta’s new “Interests” connector…
 
 ## Google Publisher Tag release notes
 - 14/12 01:00 | Week of December 14, 2026 | https://developers.google.com/publisher-tag/release-notes?utm_source=feed&utm_medium=rss#2026-12-14 | Change Added two new Publisher Console warnings, SLOT_LOCATION_HIDDEN and SLOT_LOCATION_NOT_IN_DOM , which are logged when GPT cannot determine an ad slot's page position at request time because the slot (or an ancestor container) is hidden with CSS display: none or is missing from the DOM. This change is strictly diagnostic and does not alter ad serving behavior. Missing slot location signals can reduce buyer demand and fill. To resolve these warnings, ensure slot containers exist in the DOM before requesting ads, keep pre-render wrappers in layout using visibility: hidden or configure PageSettingsConfig.collapseDiv instead of hiding containers with display: none , and use SizeMappingBuilder to suppress ad requests for inactive responsive breakpoints.
 
 ## Press Gazette
-- 18/12 13:45 | Jason Arday: IPSO tells editors to consider welfare concerns when pursuing stories | https://pressgazette.co.uk/news/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories/ | IPSO still considering complaints against Times, Telegraph, Daily Mail, Sun and Spectator relating to Arday.
-- 18/12 11:00 | Mirror editor Chloe Hubbard rejoins Independent as chief content officer | https://pressgazette.co.uk/news/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer/ | Hubbard and CEO Christian Broughton share plans for Independent group with Press Gazette.
+- 21/12 18:49 | Samsung closes default news app and directs users to Google Discover | https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover/ | Samsung News lasted under two years in the UK.
+- 21/12 17:14 | DC Thomson profit up and revenue flat in year to March 2026 | https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026/ | Scottish publisher's small revenue rise in year to 31 March 2026 attributed to IT services acquisition.
+- 21/12 13:24 | Journalism job cuts in 2026 tracked: Techcrunch, Business Insider and People Inc | https://pressgazette.co.uk/news/journalism-job-cuts-in-2026-updates/ | Press Gazette rolling updates on redundancies made in 2026.
+- 21/12 11:37 | Reach to focus on ‘refining’ digital subs strategy in 2027 after meeting 75,000 target | https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target/ | Reach to focus on maximising subs revenue after launching premium paywalls on 25 sites in past year.
+- 21/12 11:17 | News diary 21 December – 3 January: Harry Potter TV series premieres, Russia-Ukraine ceasefires, Employment Rights Act update | https://pressgazette.co.uk/news/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update/ | A look ahead at the key events leading the news agenda this festive period, from the team at Foresight News.
 
 ## Beet.TV
-- 21/12 00:29 | OMD USA’s Bradley Rogers: AI Transformation Starts With Data | https://www.beet.tv/2026/12/omd-usas-bradley-rogers-ai-transformation-starts-with-data.html | RANCHO PALOS VERDES, CALIF. — Agency structures have been debated for years, with talk of ending silos and of elevating the role of media planning and buying. Bradley Rogers, CEO of OMD USA, sees his…
-- 21/12 00:28 | The Most Valuable Moment in Retail May Be Right After You Buy | https://www.beet.tv/2026/12/the-most-valuable-moment-in-retail-may-be-right-after-you-buy.html | RANCHO PALOS VERDES, CALIF. — What’s the most valuable moment in retail? Some think it’s the split second after a shopper has decided to buy something and is standing at the register, credit card in…
+- 21/12 22:37 | Samsung Ads’ Bérangère Degni-Rezé: Judge CTV Intermediaries on Value | https://www.beet.tv/2026/12/samsung-ads-berangere-degni-reze-judge-ctv-intermediaries-on-value.html | LONDON — CTV inherited much of its supply chain from mobile and display, where one screen served one user and one brand. Bérangère Degni-Rezé, head of TV Plus EMEA at Samsung Ads, thinks that…
+- 21/12 22:37 | DatafuelX’s Dan Aversano Wants AI to Save Advertising from Terrifying Dependence on Excel | https://www.beet.tv/2026/12/datafuelxs-dan-aversano-wants-ai-to-save-advertising-from-terrifying-dependence-on-excel.html | RANCHO PALOS VERDES, Calif. – Somewhere in America, a 24-year-old media planner is one accidental deletion of a spreadsheet column away from causing a financial crisis that would require…
+
+## Kampanje
+- 22/12 08:03 | - Litt deilig at ingen sitter på fasiten lenger | https://www.kampanje.com/premium/litt-deilig-at-ingen-sitter-pa-fasiten-lenger/1051737 | Møt daglig leder i Schibsted Partnerstudio, Mikaela Folkestad, i «Sju slag».
+- 22/12 07:30 | Aksjeplukkere satser på ekstremroing | https://www.kampanje.com/markedsforing/aksjeplukkere-satser-pa-ekstremroing/1051913 | Pengefondet Delphi inngår samarbeid med rolag.
+- 22/12 07:17 | TV-selskap setter fart med nytt reklamebyrå | https://www.kampanje.com/premium/rikstv-setter-fart-med-nytt-reklamebyra/1052033 | TV-distributøren har valgt Morgenstern som ny reklamepartner.
+- 22/12 07:11 | Sikrer hundrevis av TV-jobber: - Uvirkelig | https://www.kampanje.com/premium/netflix-med-julegave-for-hundrevis-av-tv-arbeidere-uvirkelig/1052141 | Stjerneregissør gleder seg på vegne av en hel norsk TV- og filmbransjen etter at Netflix slapp nyheten om den nye sesongen av Harry Hole.
+- 21/12 18:25 | Netflix samler supertrioen på ny: - Vi skal lage en bedre sesong | https://www.kampanje.com/premium/netflix-samler-supertrioen-pa-ny-vi-skal-lage-en-bedre-sesong/1052116 | Politibil, sirener og Frelsesarmenen-konsert var bakteppet da Netflix avslørte nyheten om den nye Harry Hole-serien.-
+- 21/12 15:12 | DNB lurer kunder i ny skjult kamera-film | https://www.kampanje.com/markedsforing/dnb-lurer-kunder-i-ny-skjult-kamera-film/1051727
+- 21/12 15:00 | Over 800.000 så Norge tape mot Frankrike | https://www.kampanje.com/medier/over-800000-sa-norge-tape-mot-frankrike/1052066 | Til tross for semifinaletap var de norske TV-seerne lojale mot håndballjentene.
+- 21/12 12:38 | Netflix vil ha mer Harry Hole - stort PR-show i Oslo Sentrum | https://www.kampanje.com/premium/netflix-vil-ha-mer-harry-hole-stort-pr-show-i-oslo-sentrum/1051964 | Strømmegiganten kan endelig bekrefte at det blir en ny sesong med Harry Hole.
+- 21/12 12:08 | Seerfall for Spillet: - Ikke unaturlig | https://www.kampanje.com/premium/seerfall-for-spillet-ikke-unaturlig/1051863 | Seersnittet er på det jevne, men finalen har mistet over 260.000 seere.
+- 21/12 11:41 | Grønntun får britisk kapitalfond som ny eier | https://www.kampanje.com/pr/gronntun-far-britisk-kapitalfond-som-ny-eier/1051890 | PR-konsernet venter samtidig å passere én milliard kroner i byråinntekt.
+- 21/12 10:08 | Orkla avblåser «Bamsemums-krisen»: - Har latt oss overbevise | https://www.kampanje.com/premium/orkla-avblaser-bamsemums-krisen-har-latt-oss-overbevise/1051810 | Fjerningen av en vits på Bamsemums-posene fikk «Bamsemoms»-sjefen til å «tvile på livsgjerningen». Nå snur Orka etter et møte med ham.
+- 21/12 09:40 | Røde Kors med kampanje mot ensomhet i mørketiden | https://www.kampanje.com/reklame/rode-kors-med-kampanje-mot-ensomhet-i-morketiden/1051414 | - Vi minne om at hver og en av oss kan lyse opp hverdagen til et annet menneske, sier kommunikasjonssjef.
+- 21/12 08:29 | Disse 12 tjenestene kan få strømmeskatt | https://www.kampanje.com/premium/disse-12-tjenestene-kan-fa-strommeskatt/1051789 | Én aktør fikk varsel, men er ikke på den nye listen fra Medietilsynet.
+- 21/12 08:02 | TUI lanserer global kampanje med ny maskot | https://www.kampanje.com/markedsforing/tui-lanserer-global-kampanje-med-ny-maskot/1051282 | En teddybjørn blir TUIs maskot.
+- 21/12 07:31 | Geelmuyden går fra Geelmuyden Kiese til konkurrenten | https://www.kampanje.com/pr/geelmuyden-gar-fra-geelmuyden-kiese-til-konkurrenten/1051680 | Karen Geelmuyden blir seniorrådgiver i WergelandApenes.
+- 21/12 07:20 | - En merkevare bør kjennes før den gjenkjennes | https://www.kampanje.com/kommentar/en-merkevare-bor-kjennes-for-den-gjenkjennes-1/1051179 | - Vi designere har gradvis gått fra å uttrykke noe til å optimalisere noe, skriver Kurppa Hosk-sjef, Sanda Zahirovic i denne kommentaren.
+- 21/12 07:15 | Hudd-gründeren slutter i eget selskap: - Dårlig samvittighet for barna mine | https://www.kampanje.com/premium/hudd-gruenderen-slutter-i-eget-selskap-darlig-samvittighet-for-barna-mine/1051513 | Eigil Arff Tarjem gründet frem Hudd og ledet selskapet ved to anledninger. Nå har han trukket seg ut. - Det er vemodig, sier han til Kampanje.
 
 ## Pixalate (leverandør)
-- 18/12 16:39 | SmartyAds Extends Pixalate Partnership | https://www.pixalate.com/blog/smartyads-extends-pixalate-partnership | This is a republication. See the original blog here .
+- 21/12 14:32 | Open Horizons Media Partners With Pixalate | https://www.pixalate.com/blog/open-horizons-media-partners-with-pixalate | This is a republication. See the original blog here .
+
+## Magnite (leverandør, i stacken)
+- 21/12 15:00 | DV+ Publishers and Buyers Win With Variable Take Rate | https://www.magnite.com/blog/dv-publishers-and-buyers-win-with-variable-take-rate/ | Programmatic advertising is built on competition. Every impression is an opportunity for buyers to reach an audience and for publishers to generate revenue. But in a real-time auction, two bids at…
 
 ## Ændringer på sider uden feed
 Ingen ændringer siden sidst.
