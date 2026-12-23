@@ -1,21 +1,17 @@
 {
- "generated": "2026-12-22T09:53:59+00:00",
+ "generated": "2026-12-23T08:30:57+00:00",
  "feeds_i_alt_og_i_vindue": {
-  "AdExchanger": [
-   10,
-   3
-  ],
   "Digiday": [
    15,
-   5
+   9
   ],
   "AdTechRadar": [
    10,
-   1
+   0
   ],
   "Marketecture": [
    20,
-   1
+   0
   ],
   "ExchangeWire": [
    10,
@@ -23,23 +19,23 @@
   ],
   "PPC Land": [
    100,
-   89
+   85
   ],
   "The Current": [
-   2,
-   2
+   3,
+   1
   ],
   "Adtech Today": [
    1000,
-   14
+   12
   ],
   "tipsheet.ai (tips)": [
    10,
-   1
+   2
   ],
   "Google Publisher Tag release notes": [
    87,
-   1
+   0
   ],
   "Google Ads & Commerce": [
    20,
@@ -63,11 +59,11 @@
   ],
   "Press Gazette": [
    10,
-   6
+   3
   ],
   "Beet.TV": [
    25,
-   2
+   0
   ],
   "Orchestra": [
    10,
@@ -75,19 +71,19 @@
   ],
   "Journalisten": [
    10,
-   6
+   4
   ],
   "Kampanje": [
-   38,
-   19
+   37,
+   13
   ],
   "Pixalate (leverandør)": [
    6,
-   1
+   2
   ],
   "Magnite (leverandør, i stacken)": [
    10,
-   1
+   0
   ],
   "Index Exchange (leverandør, i stacken)": [
    10,
@@ -107,6 +103,10 @@
   ]
  },
  "fejl": [
+  [
+   "AdExchanger",
+   "HTTPError: HTTP Error 404: Not Found"
+  ],
   [
    "Search Engine Land",
    "HTTPError: HTTP Error 403: Forbidden"
