@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-23
-generated: 2026-12-23 09:30
-window_from: 2026-12-22 05:30
-items: 134
-ikke hentet: AdExchanger (HTTPError: HTTP Error 404: Not Found); Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
+generated: 2026-12-23 10:25
+window_from: 2026-12-22 06:25
+items: 132
+ikke hentet: AdExchanger (HTTPError: HTTP Error 404: Not Found); tipsheet.ai (tips) (URLError: <urlopen error timed out>); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); tipsheet.ai arkiv (URLError: <urlopen error timed out>)
 uden datoer: ingen
 bemærk: intet
 
@@ -13,17 +13,16 @@ bemærk: intet
 - 23/12 06:01 | Fashion’s AI shopping agents need a better brief from brands | https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.
 - 22/12 21:09 | What marketers need to know about messaging as a media channel | https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private…
 - 22/12 20:38 | How experiential marketing is creating new engagement opportunities for pharma brands | https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize…
-- 22/12 06:01 | WTF is Global Privacy Control, and why did Apple just build it into Safari | https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.
-- 22/12 06:01 | Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets? | https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.
-- 22/12 06:01 | How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years | https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.
-- 22/12 06:01 | The 3 biggest AI decisions marketers made in 2026 | https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.
 
 ## ExchangeWire
-- 23/12 09:30 | 2026 in Review: Our Columnists Look Back | https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/ | ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the…
+- 23/12 10:22 | 2026 in Review: Our Columnists Look Back | https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/ | ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the…
+- 23/12 10:21 | Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs | https://www.exchangewire.com/blog/2026/12/23/digest-google-removes-blog-claiming-ai-leads-to-far-fewer-clickthroughs/ | In today’s Digest: Google rolls back claim on AI clickthroughs; Snapchat putting users in ads?; 2027 predictions…
 - 22/12 14:00 | 2027 Predictions: Which Metric will Buyers Actually Trade On? | https://www.exchangewire.com/blog/2026/12/22/2027-predictions-which-metric-will-buyers-actually-trade-on/ | Our predictions series continues, this time a panel of experts looks at attention, quality and the signals that will define how media is bought in 2027...
 - 22/12 10:01 | Digest: Meta’s Muse to be Used for Ad Targeting? | https://www.exchangewire.com/blog/2026/12/22/digest-metas-muse-to-be-used-for-ad-targeting/ | In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising...
 
 ## PPC Land
+- 23/12 09:40 | The fine print behind 'Accept all' must be fair, Germany's top court rules | https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/
+- 23/12 09:35 | Vermont's data broker law reaches cookie IDs and ad segments on January 1 | https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/
 - 23/12 09:30 | Recruiters can ignore this EU hiring AI. It still decides, watchdog says | https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/
 - 23/12 09:28 | Washington's plan for policing AI: the laws it already has | https://ppc.land/washingtons-plan-for-policing-ai-the-laws-it-already-has/
 - 23/12 09:06 | Amazon's January ad fee change slips to April. The report deletion does not | https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/
@@ -127,16 +126,13 @@ bemærk: intet
 - 22/12 09:29 | India Is ChatGPT’s Largest Market: What It Means for Marketers | https://adtechtoday.com/india-chatgpt-largest-market-what-it-means-for-marketers/ | OpenAI’s first impact report confirms India as ChatGPT’s largest market by weekly users. Here is what the data means for brands and ChatGPT Ads.
 - 22/12 08:53 | WondrBridge and Prophecy Partner on AI Data Preparation | https://adtechtoday.com/wondrbridge-prophecy-ai-data-preparation-partnership/ | Wondrlab’s WondrBridge will resell, implement and run Prophecy’s AI data platform as a managed service for enterprises in India and ANZ.
 
-## tipsheet.ai (tips)
-- 23/12 06:01 | AI search wants viewthrough attribution | https://tipsheet.ai/news/ai-search-attribution/ | Google is preparing to test giving AI search ads credit for purchases made after consumers see the ads, even if they never click on them, according to a Google presentation viewed by The Wall Street…
-- 22/12 06:01 | Stagwell leans into ads for agents | https://tipsheet.ai/news/stagwell-agentic-advertising/ | Agency holding company Stagwell is treating AI agents as a distinct advertising audience, alongside humans. With a new Mobian integration, Stagwell’s agencies and clients can now buy Agent Ads…
-
 ## Press Gazette
 - 23/12 09:00 | Why ad agency Stagwell is becoming a publisher | https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher/ | Stagwell bought Future's B2B publishing titles for £52.5m.
 - 22/12 17:34 | Salt Lake Tribune retains 90% of subscribers as donors after taking down paywall | https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/ | The Tribune has more than 32,000 digital members, largely in line with pre-paywall levels.
 - 22/12 10:48 | Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI | https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/ | Google Cloud blog post went against tech giant's own guidance on search.
 
 ## Journalisten
+- 23/12 10:12 | Årets kriser: Ingen elskede TV 2 | https://journalisten.dk/aarets-kriser-ingen-elskede-tv-2/ | 1. TV 2 – Alle elsker Rasmus. ”Fedt, I tænker nyt og vildt”, lød det først fra TV 2’s indholdsdirektør. Men så fedt var det alligevel ikke, da både hovedpersonen, politikere, skuespillere og medier…
 - 23/12 07:50 | Kristine Sofie Bugbee fra Mørkeland: Årets WTF er Euromans Lars Løkke-interview | https://journalisten.dk/kristine-sofie-bugbee-fra-moerkeland-aarets-wtf-er-euromans-lars-loekke-interview/ | Hvad var årets billede?Billederne af primært unge mænd og teenagedrenge, der i tusindvis svømmede i land i Ceuta på samme tid, angiveligt efter falske rygter på sociale medier, som påstod, at grænsen…
 - 22/12 11:46 | Se listen: Sådan bliver 411 millioner kroner fordelt på 80 medier | https://journalisten.dk/se-listen-saadan-bliver-411-millioner-kroner-fordelt-paa-80-medier/ | De godt 410 millioner kroner fra mediestøttepuljen til den redaktionelle produktionsstøtte for 2027 er blevet foreløbigt fordelt til 80 medier, mens 10 medier har fået afslag på støtte.Det fremgår af…
 - 22/12 10:00 | Rane Willerslevs medietække rammer Nationalmuseet som en boomerang | https://journalisten.dk/rane-willerslevs-medietaekke-rammer-nationalmuseet-som-en-boomerang/ | Rane Willerslev blev præsenteret som lidt af en superstjerne med tung forskningsmæssig indsigt og usædvanligt gode kommunikationsevner, da han blev udpeget til direktør for Nationalmuseet i 2017.Med…

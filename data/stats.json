@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-23T08:30:57+00:00",
+ "generated": "2026-12-23T09:25:08+00:00",
  "feeds_i_alt_og_i_vindue": {
   "Digiday": [
    15,
-   9
+   5
   ],
   "AdTechRadar": [
    10,
@@ -15,11 +15,11 @@
   ],
   "ExchangeWire": [
    10,
-   3
+   4
   ],
   "PPC Land": [
    100,
-   85
+   87
   ],
   "The Current": [
    3,
@@ -28,10 +28,6 @@
   "Adtech Today": [
    1000,
    12
-  ],
-  "tipsheet.ai (tips)": [
-   10,
-   2
   ],
   "Google Publisher Tag release notes": [
    87,
@@ -71,10 +67,10 @@
   ],
   "Journalisten": [
    10,
-   4
+   5
   ],
   "Kampanje": [
-   37,
+   36,
    13
   ],
   "Pixalate (leverandør)": [
@@ -108,8 +104,16 @@
    "HTTPError: HTTP Error 404: Not Found"
   ],
   [
+   "tipsheet.ai (tips)",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
    "Search Engine Land",
    "HTTPError: HTTP Error 403: Forbidden"
+  ],
+  [
+   "tipsheet.ai arkiv",
+   "URLError: <urlopen error timed out>"
   ]
  ]
 }
