@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-23
-generated: 2026-12-23 10:25
-window_from: 2026-12-22 06:25
-items: 132
-ikke hentet: AdExchanger (HTTPError: HTTP Error 404: Not Found); tipsheet.ai (tips) (URLError: <urlopen error timed out>); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); tipsheet.ai arkiv (URLError: <urlopen error timed out>)
+generated: 2026-12-23 10:54
+window_from: 2026-12-22 06:54
+items: 136
+ikke hentet: AdExchanger (HTTPError: HTTP Error 404: Not Found); Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: intet
 
@@ -21,6 +21,7 @@ bemærk: intet
 - 22/12 10:01 | Digest: Meta’s Muse to be Used for Ad Targeting? | https://www.exchangewire.com/blog/2026/12/22/digest-metas-muse-to-be-used-for-ad-targeting/ | In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising...
 
 ## PPC Land
+- 23/12 10:33 | The affiliate network Clint Eastwood never ran, and the $8.1m he did win | https://ppc.land/the-affiliate-network-clint-eastwood-never-ran-and-the-8-1m-he-did-win/
 - 23/12 09:40 | The fine print behind 'Accept all' must be fair, Germany's top court rules | https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/
 - 23/12 09:35 | Vermont's data broker law reaches cookie IDs and ad segments on January 1 | https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/
 - 23/12 09:30 | Recruiters can ignore this EU hiring AI. It still decides, watchdog says | https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/
@@ -126,7 +127,11 @@ bemærk: intet
 - 22/12 09:29 | India Is ChatGPT’s Largest Market: What It Means for Marketers | https://adtechtoday.com/india-chatgpt-largest-market-what-it-means-for-marketers/ | OpenAI’s first impact report confirms India as ChatGPT’s largest market by weekly users. Here is what the data means for brands and ChatGPT Ads.
 - 22/12 08:53 | WondrBridge and Prophecy Partner on AI Data Preparation | https://adtechtoday.com/wondrbridge-prophecy-ai-data-preparation-partnership/ | Wondrlab’s WondrBridge will resell, implement and run Prophecy’s AI data platform as a managed service for enterprises in India and ANZ.
 
+## tipsheet.ai (tips)
+- 23/12 06:01 | AI search wants viewthrough attribution | https://tipsheet.ai/news/ai-search-attribution/ | Google is preparing to test giving AI search ads credit for purchases made after consumers see the ads, even if they never click on them, according to a Google presentation viewed by The Wall Street…
+
 ## Press Gazette
+- 23/12 10:51 | Michael Finley leaves regional press legacy after death aged 94 | https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94/ | Finley edited Sheffield Morning Telegraph aged just 32 then moved to Kent Messenger Group.
 - 23/12 09:00 | Why ad agency Stagwell is becoming a publisher | https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher/ | Stagwell bought Future's B2B publishing titles for £52.5m.
 - 22/12 17:34 | Salt Lake Tribune retains 90% of subscribers as donors after taking down paywall | https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/ | The Tribune has more than 32,000 digital members, largely in line with pre-paywall levels.
 - 22/12 10:48 | Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI | https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/ | Google Cloud blog post went against tech giant's own guidance on search.
@@ -139,6 +144,7 @@ bemærk: intet
 - 22/12 07:47 | Journalist Vilas Holst om medieåret 2026: Kongehuset stod for den stærkeste kommunikation | https://journalisten.dk/journalist-vilas-holst-om-medieaaret-2026-kongehuset-stod-for-den-staerkeste-kommunikation/ | Hvad var årets vigtigste historie?Jeg vil gerne bryde formatet og i stedet hædre alle dem, der hver dag går på arbejde for at fylde aftenens nyhedsudsendelse og morgendagens avis ud. Uden dem kunne…
 
 ## Kampanje
+- 23/12 10:34 | TV 2 tapte ankesak – må utlevere skjulte opptak | https://www.kampanje.com/medier/tv-2-tapte-ankesak-ma-utlevere-skjulte-opptak/1052440 | TV 2 må utlevere 600 timer med skjulte opptak i barnebolig-saken til politiet.
 - 23/12 09:24 | Lager julefilm for Sykehusklovnene: - En fantastisk idé | https://www.kampanje.com/markedsforing/funkel-lager-julefilm-for-sykehusklovnene-en-fantastisk-ide/1051999 | - Ambisjonen vår er å skape en ny juletradisjon i Norge, sier leder for marked og fundraising i Sykehusklovnene.
 - 23/12 09:02 | Sparebanken Norge med ny nasjonal kampanje | https://www.kampanje.com/reklame/sparebanken-norge-med-ny-nasjonal-kampanje/1052062 | Engasjement og frivillighet får spille hovedrollene i den nyeste kampanjen.
 - 23/12 08:00 | - Topper listen over merkevarer vi forbinder med julen | https://www.kampanje.com/kommentar/1052415 | - Gilde holder stand, Tine gjør et comeback. Ferske tall viser hvordan merkevarer har en plass i våre juletradisjoner, skriver Ørjan Norbom I Schibsted Marketing Services.
