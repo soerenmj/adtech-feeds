@@ -1,8 +1,8 @@
 # Ad tech-feeds
 date: 2026-12-24
-generated: 2026-12-24 09:33
-window_from: 2026-12-23 05:33
-items: 84
+generated: 2026-12-24 10:24
+window_from: 2026-12-23 06:24
+items: 79
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: intet
@@ -11,16 +11,12 @@ bemærk: intet
 - 24/12 06:35 | All I Want for Christmas Is Parental Control Over Streaming Ads | https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/ | For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement…
 - 24/12 06:03 | Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic | https://www.adexchanger.com/daily-news-roundup/thursday-24122026/ | Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing.
 - 23/12 11:00 | What This Sports Media Startup Learned From Another’s Failure | https://www.adexchanger.com/tv/what-this-sports-media-startup-learned-from-anothers-failure/ | Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the…
-- 23/12 06:03 | OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon | https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/ | Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to…
 
 ## Digiday
 - 24/12 06:01 | Digiday’s guide to what’s in and out for publishers in 2027 | https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | 2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.
 - 24/12 06:01 | Digiday+ Research: How content formats shape creator campaign performance | https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.
 - 24/12 06:01 | The creator economy’s winners and losers of 2026 | https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?
 - 23/12 16:14 | How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps | https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally…
-- 23/12 06:01 | Digiday’s holiday menu: If the platforms were cocktails | https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Shaken, stirred and served with a garnish of ad tech drama
-- 23/12 06:01 | Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2 | https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here is a second installment of their answers.
-- 23/12 06:01 | Fashion’s AI shopping agents need a better brief from brands | https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.
 
 ## ExchangeWire
 - 23/12 12:00 | 2027 Predictions: Creators and Media Converge? | https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/ | In our final 2027 predictions feature, we look at the importance of creators on the media plan, and how that will shift over the next 12 months…
@@ -85,9 +81,6 @@ bemærk: intet
 - 23/12 13:23 | Jahid Ahmed Joins DAMAC Properties as Digital Head – Acquisition | https://adtechtoday.com/jahid-ahmed-damac-properties-digital-head-acquisition/ | The former HDFC Bank digital marketing head moves to Dubai to run digital acquisition for the property developer.
 - 23/12 13:03 | Cheil India Appoints Nisha Didwania as Head of Media and Commerce | https://adtechtoday.com/cheil-india-nisha-didwania-head-of-media-commerce/ | Didwania joins from Publicis Media’s Spark Foundry and will lead the agency’s integrated media mandate.
 - 23/12 13:00 | AAAI Opens Consultation on Post-Quantum Cryptography for Agencies | https://adtechtoday.com/aaai-post-quantum-cryptography-consultation-paper/ | The discussion draft from the AAAI Council for AI asks agencies to hold less consumer data and to have a plan for 2027 ready by March.
-
-## tipsheet.ai (tips)
-- 23/12 06:01 | AI search wants viewthrough attribution | https://tipsheet.ai/news/ai-search-attribution/ | Google is preparing to test giving AI search ads credit for purchases made after consumers see the ads, even if they never click on them, according to a Google presentation viewed by The Wall Street…
 
 ## Press Gazette
 - 23/12 10:51 | Michael Finley leaves regional press legacy after death aged 94 | https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94/ | Finley edited Sheffield Morning Telegraph aged just 32 then moved to Kent Messenger Group.
