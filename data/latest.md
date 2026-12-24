@@ -1,7 +1,7 @@
 # Ad tech-feeds
 date: 2026-12-24
-generated: 2026-12-24 10:24
-window_from: 2026-12-23 06:24
+generated: 2026-12-24 10:55
+window_from: 2026-12-23 06:55
 items: 79
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
