@@ -1,14 +1,11 @@
 # Ad tech-feeds
 date: 2026-12-25
-generated: 2026-12-25 10:20
-window_from: 2026-12-24 06:20
-items: 40
+generated: 2026-12-25 10:51
+window_from: 2026-12-24 06:51
+items: 39
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: intet
-
-## AdExchanger
-- 24/12 06:35 | All I Want For Christmas Is Parental Control Over Streaming Ads | https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/ | For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement…
 
 ## Digiday
 - 25/12 06:01 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
