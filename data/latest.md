@@ -1,23 +1,18 @@
 # Ad tech-feeds
 date: 2026-12-25
-generated: 2026-12-25 09:28
-window_from: 2026-12-24 05:28
-items: 46
+generated: 2026-12-25 10:20
+window_from: 2026-12-24 06:20
+items: 40
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: intet
 
 ## AdExchanger
 - 24/12 06:35 | All I Want For Christmas Is Parental Control Over Streaming Ads | https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/ | For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement…
-- 24/12 06:03 | Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic | https://www.adexchanger.com/daily-news-roundup/thursday-24122026/ | Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing.
 
 ## Digiday
 - 25/12 06:01 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
 - 25/12 06:01 | The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling | https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | What do creator economy leaders predict will happen in 2027, from infrastructure to measurement to AI?
-- 24/12 06:01 | Digiday’s guide to what’s in and out for publishers in 2027 | https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | 2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.
-- 24/12 06:01 | TikTok Shop looks back on 2026 and sees creators everywhere | https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.
-- 24/12 06:01 | Digiday+ Research: How content formats shape creator campaign performance | https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.
-- 24/12 06:01 | The creator economy’s winners and losers of 2026 | https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?
 
 ## PPC Land
 - 25/12 09:14 | Concentration past, concentration present, concentration yet to come | https://ppc.land/concentration-past-concentration-present-concentration-yet-to-come/
@@ -58,7 +53,6 @@ bemærk: intet
 - 24/12 13:29 | Canva YouTube Shorts Integration Adds One-Click Publishing | https://adtechtoday.com/canva-youtube-shorts-integration/ | Creators can open a Short’s template in Canva, make their own version and publish it to their channel without leaving the editor.
 - 24/12 12:12 | Ajay Kakar and Amitesh Rao to Lead ABBY Awards 2027 | https://adtechtoday.com/abby-awards-2027-ajay-kakar-amitesh-rao/ | The Advertising Club has named Ajay Kakar Chair and Amitesh Rao Co-Chair for the 2027 edition, which will be presented at Goafest.
 - 24/12 07:06 | Nestlé Builds In-House Consumer Data Hub for 10 European Markets | https://adtechtoday.com/nestle-consumer-data-hub-europe/ | The hub brings 25 million consumer profiles into one place, with one consent framework shared across Nestlé’s European categories.
-- 24/12 05:30 | Vibha Jhunjhunwala: In Gifting, Retention Is the Best Marketing | https://adtechtoday.com/vibha-jhunjhunwala-corporate-gifting-india/ | Le Pure Chocolatier founder Vibha Jhunjhunwala on corporate gifting in India: why retention is the best marketing, what an Indian founder can do that a global brand cannot, and her prediction for…
 
 ## IAB Europe
 - 24/12 12:26 | The War of the Bridges, or Merry Christmas! By IAB Ukraine's CEO Anastasiya Baydachenko | https://iabeurope.eu/the-war-of-the-bridges-or-merry-christmas-by-iab-ukraines-ceo-anastasiya-baydachenko/ | As many of us prepare to celebrate Christmas with our families, our colleagues in Ukraine contiue to face unimaginable challenges. […]
