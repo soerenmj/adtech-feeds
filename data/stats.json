@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T09:51:35+00:00",
+ "generated": "2026-12-28T08:45:51+00:00",
  "feeds_i_alt_og_i_vindue": {
   "AdExchanger": [
    10,
-   0
+   1
   ],
   "Digiday": [
    15,
-   2
+   4
   ],
   "AdTechRadar": [
    10,
-   0
+   1
   ],
   "Marketecture": [
    20,
@@ -23,19 +23,15 @@
   ],
   "PPC Land": [
    100,
-   24
+   100
   ],
   "The Current": [
    1,
    0
   ],
-  "Adtech Today": [
-   1000,
-   12
-  ],
   "tipsheet.ai (tips)": [
    10,
-   0
+   1
   ],
   "Google Publisher Tag release notes": [
    87,
@@ -55,11 +51,11 @@
   ],
   "IAB Europe": [
    12,
-   1
+   0
   ],
   "noyb": [
-   296,
-   0
+   297,
+   1
   ],
   "Press Gazette": [
    10,
@@ -67,7 +63,7 @@
   ],
   "Beet.TV": [
    25,
-   0
+   2
   ],
   "Orchestra": [
    10,
@@ -75,11 +71,7 @@
   ],
   "Journalisten": [
    10,
-   0
-  ],
-  "Kampanje": [
-   36,
-   0
+   1
   ],
   "Pixalate (leverandør)": [
    6,
@@ -108,8 +100,16 @@
  },
  "fejl": [
   [
+   "Adtech Today",
+   "kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\\n<html lang=\"en\">\\n<head>\\n'"
+  ],
+  [
    "Search Engine Land",
    "HTTPError: HTTP Error 403: Forbidden"
+  ],
+  [
+   "Kampanje",
+   "kunne ikke læses: not well-formed (invalid token): line 7, column 22; starter med b'<!DOCTYPE html>\\n<html>\\n    <head>\\n      '"
   ]
  ]
 }

@@ -1,58 +1,138 @@
 # Ad tech-feeds
-date: 2026-12-25
-generated: 2026-12-25 10:51
-window_from: 2026-12-24 06:51
-items: 39
-ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
+date: 2026-12-28
+generated: 2026-12-28 09:45
+window_from: 2026-12-25 05:45
+items: 111
+ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Kampanje (kunne ikke læses: not well-formed (invalid token): line 7, column 22; starter med b'<!DOCTYPE html>\n<html>\n    <head>\n      ')
 uden datoer: ingen
-bemærk: intet
+bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
+
+## AdExchanger
+- 28/12 06:45 | AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes | https://www.adexchanger.com/opinion/adexchangers-top-10-guest-columns-of-2026-the-year-of-agentic-ai-hot-takes/ | Everybody wanted to talk about agentic advertising in 2026. It should come as no surprise, then, that agentic AI discussion dominated AdExchanger’s most popular guest opinion columns this year. But,…
 
 ## Digiday
+- 28/12 06:01 | A timeline of the major deals between publishers and AI tech companies in 2026 | https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.
+- 28/12 06:01 | Publicis investment vet John Muszynski finally goes on the record before stepping down | https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.
 - 25/12 06:01 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
 - 25/12 06:01 | The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling | https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | What do creator economy leaders predict will happen in 2027, from infrastructure to measurement to AI?
 
+## AdTechRadar
+- 26/12 05:00 | Google to Block Unauthorized AI Agents From Its Ad Platforms | https://adtechradar.com/2026/12/25/google-ad-platforms-ai-agent-ban/ | Google is putting new restrictions on how AI agents access its advertising platforms. Starting in January 2027, Google…
+
 ## PPC Land
-- 25/12 09:14 | Concentration past, concentration present, concentration yet to come | https://ppc.land/concentration-past-concentration-present-concentration-yet-to-come/
-- 24/12 23:00 | Nvidia sells the chips. Four senators worry about it owning the shop | https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/
-- 24/12 22:56 | itch.io's stolen data was 11 years old. Some of the keys still worked | https://ppc.land/itch-ios-stolen-data-was-11-years-old-some-of-the-keys-still-worked/
-- 24/12 22:53 | MoneyGram's help desk let impostors in. New York wants $5 million | https://ppc.land/moneygrams-help-desk-let-impostors-in-new-york-wants-5-million/
-- 24/12 22:52 | Yazio knew users' target weight. Now a stranger may know it too | https://ppc.land/yazio-knew-users-target-weight-now-a-stranger-may-know-it-too/
-- 24/12 22:49 | Vendors that reuse client data lose their cover, Dutch watchdog says | https://ppc.land/vendors-that-reuse-client-data-lose-their-cover-dutch-watchdog-says/
-- 24/12 22:47 | UK news sites tell AI bots to keep out. Google gets a pass | https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/
-- 24/12 22:43 | Character.AI seeks a 75-day limit on injury claims, with minors exempt | https://ppc.land/character-ai-seeks-a-75-day-limit-on-injury-claims-with-minors-exempt/
-- 24/12 22:39 | Paylocity called it a backup. An Illinois court says it can be possession | https://ppc.land/paylocity-called-it-a-backup-an-illinois-court-says-it-can-be-possession/
-- 24/12 22:38 | Apple can't read the faceprints. A judge says it holds them anyway | https://ppc.land/apple-cant-read-the-faceprints-a-judge-says-it-holds-them-anyway/
-- 24/12 22:35 | A link on X now costs 20 cents - if software posts it | https://ppc.land/a-link-on-x-now-costs-20-cents-if-software-posts-it/
-- 24/12 22:31 | Nintendo's Mario Kart holiday race pays 50 points and not a cent in cash | https://ppc.land/nintendos-mario-kart-holiday-race-pays-50-points-and-not-a-cent-in-cash/
-- 24/12 22:28 | A pothole gave life advice on LinkedIn. An MP asked who approved it | https://ppc.land/a-pothole-gave-life-advice-on-linkedin-an-mp-asked-who-approved-it/
-- 24/12 22:26 | Amazon weighs agency growth plans for a status it has put on hold | https://ppc.land/amazon-weighs-agency-growth-plans-for-a-status-it-has-put-on-hold/
-- 24/12 22:24 | South Korea wants parents to ask the kids before posting their photos | https://ppc.land/south-korea-wants-parents-to-ask-the-kids-before-posting-their-photos/
-- 24/12 22:22 | India asks who pays when an AI agent oversteps | https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/
-- 24/12 22:21 | India wants a price tag on every paid recommendation | https://ppc.land/india-wants-a-price-tag-on-every-paid-recommendation/
-- 24/12 22:20 | Dutch court bans sale of Meta's camera glasses. The little light fell short | https://ppc.land/dutch-court-bans-sale-of-metas-camera-glasses-the-little-light-fell-short/
-- 24/12 22:17 | IntelliCloud ended June with $162 in cash. Its shares are priced at 5 cents | https://ppc.land/intellicloud-ended-june-with-162-in-cash-its-shares-are-priced-at-5-cents/
-- 24/12 22:16 | Google left a Search Console door open for AI. Mueller expects it to shut | https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/
-- 24/12 21:43 | Meta needs websites alive. It would rather keep the visitors | https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/
-- 24/12 21:01 | It's not the sneakers. Google sorts shopping searches by motive | https://ppc.land/its-not-the-sneakers-google-sorts-shopping-searches-by-motive/
-- 24/12 20:55 | Game: One boss steering two rivals needs a clear chain of command | https://ppc.land/game-one-boss-steering-two-rivals-needs-a-clear-chain-of-command/
-- 24/12 08:36 | Judge lets consumer group sue Meta over its claims that it fights scam ads | https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/
+- 28/12 09:43 | Safety case | https://ppc.land/safety-case/
+- 28/12 09:41 | Ad destination | https://ppc.land/ad-destination/
+- 28/12 09:38 | Vacation rental ads | https://ppc.land/vacation-rental-ads/
+- 28/12 09:37 | Content ID | https://ppc.land/content-id/
+- 28/12 09:36 | Rights holder | https://ppc.land/rights-holder/
+- 28/12 07:09 | AI alignment | https://ppc.land/ai-alignment/
+- 28/12 07:08 | Percent CPC | https://ppc.land/percent-cpc/
+- 28/12 07:08 | Hotel price feed | https://ppc.land/hotel-price-feed/
+- 28/12 07:07 | Contract assignment | https://ppc.land/contract-assignment/
+- 28/12 07:06 | Fraudulent transfer | https://ppc.land/fraudulent-transfer/
+- 28/12 07:05 | Rule of lenity | https://ppc.land/rule-of-lenity/
+- 28/12 07:04 | Model parameters | https://ppc.land/model-parameters/
+- 28/12 07:01 | Musical key | https://ppc.land/musical-key/
+- 28/12 07:00 | Rate limiting | https://ppc.land/rate-limiting/
+- 28/12 06:59 | Staging site | https://ppc.land/staging-site/
+- 28/12 06:58 | Owned media | https://ppc.land/owned-media/
+- 28/12 06:57 | Privilege escalation | https://ppc.land/privilege-escalation/
+- 28/12 06:56 | Control plane | https://ppc.land/control-plane/
+- 28/12 06:56 | Server-side request forgery | https://ppc.land/server-side-request-forgery/
+- 28/12 06:55 | NoSQL database | https://ppc.land/nosql-database/
+- 28/12 06:54 | Insider threat | https://ppc.land/insider-threat/
+- 28/12 06:53 | Beatgrid | https://ppc.land/beatgrid/
+- 28/12 06:45 | Amazon lets software order ad studies. The measurer may be Amazon itself | https://ppc.land/amazon-lets-software-order-ad-studies-the-measurer-may-be-amazon-itself/
+- 28/12 06:41 | CI/CD pipeline | https://ppc.land/ci-cd-pipeline/
+- 28/12 06:40 | Pull request | https://ppc.land/pull-request/
+- 28/12 06:39 | Stem separation | https://ppc.land/stem-separation/
+- 28/12 06:37 | Coordinated vulnerability disclosure | https://ppc.land/coordinated-vulnerability-disclosure/
+- 28/12 06:36 | Content management system | https://ppc.land/content-management-system/
+- 28/12 06:35 | Honeypot | https://ppc.land/honeypot/
+- 28/12 06:33 | Brute force attack | https://ppc.land/brute-force-attack/
+- 28/12 06:33 | Model gateway | https://ppc.land/model-gateway/
+- 28/12 06:31 | Software supply chain | https://ppc.land/software-supply-chain/
+- 28/12 06:29 | Zero-day | https://ppc.land/zero-day/
+- 28/12 06:27 | DJ controller | https://ppc.land/dj-controller/
+- 28/12 06:27 | Lossless audio | https://ppc.land/lossless-audio/
+- 28/12 06:24 | Prompt caching | https://ppc.land/prompt-caching/
+- 28/12 06:21 | Ogg Vorbis | https://ppc.land/ogg-vorbis/
+- 28/12 06:20 | Public performance rights | https://ppc.land/public-performance-rights/
+- 28/12 06:18 | Collaborative listening | https://ppc.land/collaborative-listening/
+- 28/12 06:17 | Lyria | https://ppc.land/lyria/
+- 28/12 06:06 | Game: Old campaign habits outlive the platforms that taught them | https://ppc.land/game-old-campaign-habits-outlive-the-platforms-that-taught-them/
+- 27/12 23:38 | Threat model | https://ppc.land/threat-model/
+- 27/12 23:37 | SQL injection | https://ppc.land/sql-injection/
+- 27/12 23:32 | Beats per minute | https://ppc.land/beats-per-minute/
+- 27/12 23:31 | CDAFA | https://ppc.land/cdafa/
+- 27/12 23:28 | High-consideration purchase | https://ppc.land/high-consideration-purchase/
+- 27/12 23:26 | Microsoft Merchant Center | https://ppc.land/microsoft-merchant-center/
+- 27/12 23:24 | Ad spend tracking | https://ppc.land/ad-spend-tracking/
+- 27/12 23:23 | Ads Trust & Safety | https://ppc.land/ads-trust-safety/
+- 27/12 23:22 | Over-the-counter medicine ads | https://ppc.land/over-the-counter-medicine-ads/
+- 27/12 23:21 | Conversion uplift | https://ppc.land/conversion-uplift/
+- 27/12 23:20 | Publisher restrictions | https://ppc.land/publisher-restrictions/
+- 27/12 23:18 | Session identifier | https://ppc.land/session-identifier/
+- 27/12 23:17 | Webhook | https://ppc.land/webhook/
+- 27/12 23:10 | Landing page | https://ppc.land/landing-page/
+- 27/12 23:09 | Age signal | https://ppc.land/age-signal/
+- 27/12 23:07 | Percentage point | https://ppc.land/percentage-point/
+- 27/12 23:06 | Digital signage | https://ppc.land/digital-signage/
+- 27/12 23:05 | Favorites (Google Search) | https://ppc.land/google-search-favorites/
+- 27/12 23:03 | Disintermediation | https://ppc.land/disintermediation/
+- 27/12 23:01 | Data residency | https://ppc.land/data-residency/
+- 27/12 23:00 | Notice and action | https://ppc.land/notice-and-action/
+- 27/12 22:59 | Standard display ads | https://ppc.land/standard-display-ads/
+- 27/12 22:57 | Prior permission | https://ppc.land/prior-permission/
+- 27/12 22:56 | Connected Apps | https://ppc.land/connected-apps/
+- 27/12 22:54 | AI discoverability | https://ppc.land/ai-discoverability/
+- 27/12 22:53 | Selected account access | https://ppc.land/selected-account-access/
+- 27/12 22:47 | _fbp cookie | https://ppc.land/fbp-cookie/
+- 27/12 22:45 | Deluxe edition | https://ppc.land/deluxe-edition/
+- 27/12 22:44 | Vinyl variants | https://ppc.land/vinyl-variants/
+- 27/12 22:44 | Billboard 200 | https://ppc.land/billboard-200/
+- 27/12 22:42 | Representative APR | https://ppc.land/representative-apr/
+- 27/12 22:41 | Series order | https://ppc.land/series-order/
+- 27/12 22:40 | Accessibility permission | https://ppc.land/accessibility-permission/
+- 27/12 22:39 | Hulu Original | https://ppc.land/hulu-original/
+- 27/12 22:37 | Physical formats | https://ppc.land/physical-formats/
+- 27/12 22:36 | Red teaming | https://ppc.land/red-teaming/
+- 27/12 22:35 | URL parameters | https://ppc.land/url-parameters/
+- 27/12 22:34 | Avengers: Doomsday makes $1 billion in six days. Now for the fine print | https://ppc.land/avengers-doomsday-makes-1-billion-in-six-days-now-for-the-fine-print/
+- 27/12 22:32 | Google ends 2026 with more AI search data. The queries stay hidden | https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/
+- 27/12 22:32 | Shoppers who used a store's AI bought more. They already did | https://ppc.land/shoppers-who-used-a-stores-ai-bought-more-they-already-did/
+- 27/12 22:30 | Meta's Q5 guide for game makers landed two days after Q5 began | https://ppc.land/metas-q5-guide-for-game-makers-landed-two-days-after-q5-began/
+- 27/12 22:29 | Avengers: Doomsday beats Endgame in the UK, with an extra day to do it | https://ppc.land/avengers-doomsday-beats-endgame-in-the-uk-with-an-extra-day-to-do-it/
+- 27/12 22:28 | Spain got 8,800 breach reports in 2026. That doesn't mean 8,800 hacks | https://ppc.land/spain-got-8-800-breach-reports-in-2026-that-doesnt-mean-8-800-hacks/
+- 27/12 22:26 | Amazon's ad spreadsheets can now pick TV apps. A blank cell bans them | https://ppc.land/amazons-ad-spreadsheets-can-now-pick-tv-apps-a-blank-cell-bans-them/
+- 27/12 22:25 | Scrambled IP addresses now set off an alarm in Google Ads | https://ppc.land/scrambled-ip-addresses-now-set-off-an-alarm-in-google-ads/
+- 27/12 22:24 | Lindsay Lohan hires a liar. Disney+ serves the fallout on Tuesdays | https://ppc.land/lindsay-lohan-hires-a-liar-disney-serves-the-fallout-on-tuesdays/
+- 27/12 22:22 | Did the ads work? Amazon lets software order 14 kinds of study | https://ppc.land/did-the-ads-work-amazon-lets-software-order-14-kinds-of-study/
+- 27/12 22:20 | AI agents don't take holidays. The EU's cyber team wants the doors shut | https://ppc.land/ai-agents-dont-take-holidays-the-eus-cyber-team-wants-the-doors-shut/
+- 27/12 22:18 | Google's ad translator learns 22 new languages. It still only reads English | https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/
+- 27/12 22:16 | Daily fantasy sports | https://ppc.land/daily-fantasy-sports/
+- 27/12 22:14 | AI had a hand in $77.5bn of Cyber Week sales. How big a hand? | https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/
+- 27/12 22:11 | Michael Bublé won the streams. Olivia Rodrigo won Christmas | https://ppc.land/michael-buble-won-the-streams-olivia-rodrigo-won-christmas/
+- 27/12 22:10 | He tried to limit Meta's AI agent. He says it read his Signal anyway | https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/
+- 27/12 22:09 | UC Browser promised privacy. A lawsuit says it sent Alibaba a copy | https://ppc.land/uc-browser-promised-privacy-a-lawsuit-says-it-sent-alibaba-a-copy/
+- 27/12 22:08 | PrizePicks was sued over its California game. A deal was filed the same day | https://ppc.land/prizepicks-was-sued-over-its-california-game-a-deal-was-filed-the-same-day/
+- 27/12 22:07 | California gets Apple's age checks on January 1. Alabama gets a pause | https://ppc.land/california-gets-apples-age-checks-on-january-1-alabama-gets-a-pause/
+- 27/12 22:06 | Charter sues the Lakers so it can switch off their TV channel | https://ppc.land/charter-sues-the-lakers-so-it-can-switch-off-their-tv-channel/
+- 27/12 22:05 | Perplexity beat Amazon on the desktop. The iPhone is another matter | https://ppc.land/perplexity-beat-amazon-on-the-desktop-the-iphone-is-another-matter/
+- 27/12 22:03 | Amazon's DSP spreadsheets can now leave the manual behind | https://ppc.land/amazons-dsp-spreadsheets-can-now-leave-the-manual-behind/
 
-## Adtech Today
-- 25/12 08:23 | OpenAI Expands Cybersecurity Research Access With GPT-6.2 Cyber | https://adtechtoday.com/openai-expands-cybersecurity-research-access-with-gpt-6-2-cyber/ | OpenAI has introduced GPT-6.2 Cyber, a specialised AI model designed to help cybersecurity teams investigate software weaknesses and test security defences. The release is accompanied by changes to…
-- 24/12 16:38 | Hearts United Names Nora Ahern as West Coast Managing Director | https://adtechtoday.com/hearts-united-names-nora-ahern-as-west-coast-managing-director/ | Omnicom Media agency Hearts United US has appointed Nora Ahern as Executive Vice President and Managing Director of its West Coast operations. Based in Los Angeles, Ahern will oversee the agency’s…
-- 24/12 15:59 | Flipkart Reports Stronger Seller Growth in Smaller Cities Through FlipTrends 2026 | https://adtechtoday.com/flipkart-reports-stronger-seller-growth-in-smaller-cities-through-fliptrends-2026/ | Smaller cities are emerging as key contributors to Flipkart’s marketplace expansion, with regional sellers recording faster growth than their counterparts in larger markets. Flipkart’s FlipTrends…
-- 24/12 15:52 | Nykaa reports 200 million beauty product sales in 2026, with smaller cities driving customer growth | https://adtechtoday.com/nykaa-reports-200-million-beauty-product-sales-in-2026-with-smaller-cities-driving-customer-growth/ | The company’s annual beauty trends report points to rising interest in skincare ingredients, Korean beauty, premium products and personalised shopping experiences. Nykaa recorded more than 200…
-- 24/12 15:32 | Google Adds AI Shopping Visibility Insights to Merchant Center | https://adtechtoday.com/google-adds-ai-shopping-visibility-insights-to-merchant-center/ | Google has introduced new reporting features in Merchant Center to help retailers understand how their products appear in AI-powered shopping experiences and identify opportunities to improve product…
-- 24/12 14:13 | PepsiCo India Plans ₹5,700 Crore by 2030, Unveils Corporate Film | https://adtechtoday.com/pepsico-india-investment-2030-corporate-film/ | Partnership of Progress, made with Leo India, puts farmers, retailers and employees at the centre of the company’s story.
-- 24/12 14:12 | Wonderla Runs 4DX Cinema Ad at PVR INOX Before Avengers | https://adtechtoday.com/wonderla-4dx-cinema-ad-pvr-inox/ | Rapport and Initiative India adapted the amusement park chain’s film for motion-enabled seats across South India.
-- 24/12 14:12 | Citroën Ami Stars in an AI-Animated TikTok Micro-Drama | https://adtechtoday.com/citroen-ami-ai-micro-drama-tiktok/ | BETC Fullsix made six manga-inspired episodes with its in-house AI tool, Vermeer, in just over a month.
-- 24/12 13:59 | AAAI AI Bootcamp in New Delhi Draws Over 20 Agencies | https://adtechtoday.com/aaai-ai-bootcamp-new-delhi/ | The North India Chapter’s session looked at how agencies can move from trying AI tools to using them in daily work.
-- 24/12 13:29 | Canva YouTube Shorts Integration Adds One-Click Publishing | https://adtechtoday.com/canva-youtube-shorts-integration/ | Creators can open a Short’s template in Canva, make their own version and publish it to their channel without leaving the editor.
-- 24/12 12:12 | Ajay Kakar and Amitesh Rao to Lead ABBY Awards 2027 | https://adtechtoday.com/abby-awards-2027-ajay-kakar-amitesh-rao/ | The Advertising Club has named Ajay Kakar Chair and Amitesh Rao Co-Chair for the 2027 edition, which will be presented at Goafest.
-- 24/12 07:06 | Nestlé Builds In-House Consumer Data Hub for 10 European Markets | https://adtechtoday.com/nestle-consumer-data-hub-europe/ | The hub brings 25 million consumer profiles into one place, with one consent framework shared across Nestlé’s European categories.
+## tipsheet.ai (tips)
+- 28/12 06:03 | OpenAI’s $100 billion advertising challenge | https://tipsheet.ai/news/openai-2030-ads/ | Wall Street’s “axe” on digital advertising is lowering his conversational ad revenue estimates. In a research note published Dec. 23, New Street Research analyst Dan Salmon cut his ChatGPT…
 
-## IAB Europe
-- 24/12 12:26 | The War of the Bridges, or Merry Christmas! By IAB Ukraine's CEO Anastasiya Baydachenko | https://iabeurope.eu/the-war-of-the-bridges-or-merry-christmas-by-iab-ukraines-ceo-anastasiya-baydachenko/ | As many of us prepare to celebrate Christmas with our families, our colleagues in Ukraine contiue to face unimaginable challenges. […]
+## noyb
+- 27/12 12:00 | 40c3 - Sources and Materials | https://noyb.eu/en/40c3-sources-and-materials | GDPR Policy On 27 December 2026 our chairperson, Max Schrems, has given an update on the GDPR elements of the Digital Omnibus at the CCC's 40c3 conference. You can soon find the recording here. In…
+
+## Beet.TV
+- 27/12 17:02 | Want AI to Recommend Your Brand? Get Humans to Ask for It, Says WPP Media’s Jason Wescott | https://www.beet.tv/2026/12/want-ai-to-recommend-your-brand-get-humans-to-ask-for-it-says-wpp-medias-jason-wescott.html | LONDON – Having spent billions of dollars developing artificial intelligence capable of reasoning, analyzing vast quantities of information and solving complex problems, humanity has found a…
+- 27/12 17:02 | Brian Wieser: TV Mergers will Drive Out Costs, Not Capture Growth | https://www.beet.tv/2026/12/brian-wieser-tv-mergers-will-drive-out-costs-not-capture-growth.html | Can merging TV networks bring growth back to a business that advertisers are gradually leaving, or will consolidation just make a flat market cheaper to run? With global ad growth expected to slow…
+
+## Journalisten
+- 28/12 08:31 | DSB's kommunikationschef: "Det har været et virkelig dårligt år" | https://journalisten.dk/dsbs-kommunikationschef-det-har-vaeret-et-virkelig-daarligt-aar/ | Hvornår vidste du, at 2026 ville blive et svært år for DSB?”Det kom ærligt talt lidt bag på mig. I disse år er jernbanen ved at blive moderniseret, så der kan køre flere og hurtigere tog. Og da…
 
 ## Ændringer på sider uden feed
 Ingen ændringer siden sidst.
