@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-28
-generated: 2026-12-28 09:45
-window_from: 2026-12-25 05:45
-items: 111
-ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Kampanje (kunne ikke læses: not well-formed (invalid token): line 7, column 22; starter med b'<!DOCTYPE html>\n<html>\n    <head>\n      ')
+generated: 2026-12-28 11:05
+window_from: 2026-12-25 07:05
+items: 121
+ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 
@@ -13,13 +13,20 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 ## Digiday
 - 28/12 06:01 | A timeline of the major deals between publishers and AI tech companies in 2026 | https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.
 - 28/12 06:01 | Publicis investment vet John Muszynski finally goes on the record before stepping down | https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | The veteran media buyer shares his thoughts on the changing nature of investment, and what's not changed over 40 years.
-- 25/12 06:01 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.
-- 25/12 06:01 | The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling | https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | What do creator economy leaders predict will happen in 2027, from infrastructure to measurement to AI?
 
 ## AdTechRadar
 - 26/12 05:00 | Google to Block Unauthorized AI Agents From Its Ad Platforms | https://adtechradar.com/2026/12/25/google-ad-platforms-ai-agent-ban/ | Google is putting new restrictions on how AI agents access its advertising platforms. Starting in January 2027, Google…
 
 ## PPC Land
+- 28/12 11:00 | Popularity rank | https://ppc.land/popularity-rank/
+- 28/12 10:58 | Product catalog | https://ppc.land/product-catalog/
+- 28/12 10:55 | Sensitive verticals | https://ppc.land/sensitive-verticals/
+- 28/12 10:43 | Policy enforcement | https://ppc.land/policy-enforcement/
+- 28/12 10:42 | Greenlight | https://ppc.land/greenlight/
+- 28/12 10:41 | Overall deal | https://ppc.land/overall-deal/
+- 28/12 10:40 | Property groups | https://ppc.land/property-groups/
+- 28/12 10:39 | Ad penetration rate | https://ppc.land/ad-penetration-rate/
+- 28/12 10:38 | Line producer | https://ppc.land/line-producer/
 - 28/12 09:43 | Safety case | https://ppc.land/safety-case/
 - 28/12 09:41 | Ad destination | https://ppc.land/ad-destination/
 - 28/12 09:38 | Vacation rental ads | https://ppc.land/vacation-rental-ads/
@@ -111,15 +118,15 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 27/12 22:20 | AI agents don't take holidays. The EU's cyber team wants the doors shut | https://ppc.land/ai-agents-dont-take-holidays-the-eus-cyber-team-wants-the-doors-shut/
 - 27/12 22:18 | Google's ad translator learns 22 new languages. It still only reads English | https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/
 - 27/12 22:16 | Daily fantasy sports | https://ppc.land/daily-fantasy-sports/
-- 27/12 22:14 | AI had a hand in $77.5bn of Cyber Week sales. How big a hand? | https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/
-- 27/12 22:11 | Michael Bublé won the streams. Olivia Rodrigo won Christmas | https://ppc.land/michael-buble-won-the-streams-olivia-rodrigo-won-christmas/
-- 27/12 22:10 | He tried to limit Meta's AI agent. He says it read his Signal anyway | https://ppc.land/he-tried-to-limit-metas-ai-agent-he-says-it-read-his-signal-anyway/
-- 27/12 22:09 | UC Browser promised privacy. A lawsuit says it sent Alibaba a copy | https://ppc.land/uc-browser-promised-privacy-a-lawsuit-says-it-sent-alibaba-a-copy/
-- 27/12 22:08 | PrizePicks was sued over its California game. A deal was filed the same day | https://ppc.land/prizepicks-was-sued-over-its-california-game-a-deal-was-filed-the-same-day/
-- 27/12 22:07 | California gets Apple's age checks on January 1. Alabama gets a pause | https://ppc.land/california-gets-apples-age-checks-on-january-1-alabama-gets-a-pause/
-- 27/12 22:06 | Charter sues the Lakers so it can switch off their TV channel | https://ppc.land/charter-sues-the-lakers-so-it-can-switch-off-their-tv-channel/
-- 27/12 22:05 | Perplexity beat Amazon on the desktop. The iPhone is another matter | https://ppc.land/perplexity-beat-amazon-on-the-desktop-the-iphone-is-another-matter/
-- 27/12 22:03 | Amazon's DSP spreadsheets can now leave the manual behind | https://ppc.land/amazons-dsp-spreadsheets-can-now-leave-the-manual-behind/
+
+## Adtech Today
+- 28/12 07:56 | Publicis DACH Hires WPP’s Christoph Speck as Connected Media CFO | https://adtechtoday.com/publicis-dach-christoph-speck-connected-media-cfo/ | The WPP Media DACH finance chief leaves after more than 25 years with the group. He starts at Publicis on 1 January 2027.
+- 28/12 07:47 | Global Names DoubleVerify’s Stuart Flint Chief Commercial Officer | https://adtechtoday.com/global-stuart-flint-chief-commercial-officer/ | The DoubleVerify EMEA head and former TikTok Europe general manager will succeed Mike Gordon in February 2027.
+- 28/12 07:47 | Google Brings Zepto, Instamart and bigbasket Into Gemini and AI Mode | https://adtechtoday.com/google-connected-apps-india-gemini-ai-mode/ | Shoppers in India can now build a grocery cart by talking to Google, then pay in the partner’s own app. Eight services are part of the launch.
+- 28/12 07:47 | Inshorts Group Names Gaurav Jain as Chief Revenue Officer | https://adtechtoday.com/inshorts-group-gaurav-jain-chief-revenue-officer/ | The former InMobi Advertising and ShareChat executive will lead revenue and business growth across Inshorts and Public.
+- 28/12 07:46 | Sakshi Media Group Names Karthik Yellapragada as CEO | https://adtechtoday.com/sakshi-media-group-ceo-karthik-yellapragada/ | The former Nike architect moves back to India after more than 11 years in the Netherlands to lead print, TV and digital at the Telugu media group.
+- 28/12 05:30 | Five Adtech Leaders on Why Marketing in 2027 Needs More Than Reach | https://adtechtoday.com/marketing-in-2027-more-than-reach/ | Five adtech leaders, in association with MMA India, on why reach is no longer enough and what marketers should change in 2027.
+- 25/12 08:23 | OpenAI Expands Cybersecurity Research Access With GPT-6.2 Cyber | https://adtechtoday.com/openai-expands-cybersecurity-research-access-with-gpt-6-2-cyber/ | OpenAI has introduced GPT-6.2 Cyber, an AI model for cybersecurity teams, and is widening access to its models for authorised defensive research.
 
 ## tipsheet.ai (tips)
 - 28/12 06:03 | OpenAI’s $100 billion advertising challenge | https://tipsheet.ai/news/openai-2030-ads/ | Wall Street’s “axe” on digital advertising is lowering his conversational ad revenue estimates. In a research note published Dec. 23, New Street Research analyst Dan Salmon cut his ChatGPT…
@@ -132,7 +139,14 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 27/12 17:02 | Brian Wieser: TV Mergers will Drive Out Costs, Not Capture Growth | https://www.beet.tv/2026/12/brian-wieser-tv-mergers-will-drive-out-costs-not-capture-growth.html | Can merging TV networks bring growth back to a business that advertisers are gradually leaving, or will consolidation just make a flat market cheaper to run? With global ad growth expected to slow…
 
 ## Journalisten
+- 28/12 10:31 | Her er ti store jobskifter fra 2026 | https://journalisten.dk/her-er-ti-store-jobskifter-fra-2026/ | 1. Lasse Bastkjær Jensen og Henrik Bo Nielsen, farvel til DR grundet omorganisering i ledelsenI februar præsenterede DR's generaldirektør Bjarne Corydon en omorganisering, der blandt andet betød, at…
 - 28/12 08:31 | DSB's kommunikationschef: "Det har været et virkelig dårligt år" | https://journalisten.dk/dsbs-kommunikationschef-det-har-vaeret-et-virkelig-daarligt-aar/ | Hvornår vidste du, at 2026 ville blive et svært år for DSB?”Det kom ærligt talt lidt bag på mig. I disse år er jernbanen ved at blive moderniseret, så der kan køre flere og hurtigere tog. Og da…
+
+## Kampanje
+- 28/12 09:23 | Dette spørsmålet ville han stilt «profeten» fra Bærum | https://www.kampanje.com/premium/dette-sporsmalet-ville-han-stilt-profeten-fra-baerum-1/1050787 | Mannen bak dokumentaren «Kollaps - Profeten i Bærum», har også ubesvarte spørsmål.
+- 28/12 08:03 | - Drømmeåret for deg som liker turbulens | https://www.kampanje.com/kommentar/drommearet-for-deg-som-liker-turbulens/1052299 | Amidays-toppen tror 2027 blir et toppår for rastløse sjeler og virksomheter med stor appetitt på endring.
+- 28/12 07:56 | Dette er årets mest leste saker: - Blant de største i historien | https://www.kampanje.com/premium/her-er-arets-mest-leste-saker-i-norske-nettaviser/1051418 | VG-sak om Kong Haralds helsetilstand ble lest over fire millioner ganger.
+- 27/12 09:19 | - Det er fortvilende | https://www.kampanje.com/premium/det-er-fortvilende/1050671 | Avtroppende sjefredaktør Gard Steiro sier han ikke er kravstor når det gjelder ønsker, men er oppgitt over tiden vi har brukt på å beholde «selve bærebjelken i norsk mediepolitikk siden 70-tallet.»
 
 ## Ændringer på sider uden feed
 Ingen ændringer siden sidst.
