@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:33:29+00:00",
+ "generated": "2026-12-29T09:29:09+00:00",
  "feeds_i_alt_og_i_vindue": {
   "AdExchanger": [
    10,
@@ -7,7 +7,7 @@
   ],
   "Digiday": [
    15,
-   4
+   2
   ],
   "AdTechRadar": [
    10,
@@ -29,13 +29,9 @@
    1,
    0
   ],
-  "Adtech Today": [
-   1000,
-   14
-  ],
   "tipsheet.ai (tips)": [
    10,
-   2
+   1
   ],
   "Google Publisher Tag release notes": [
    87,
@@ -73,14 +69,6 @@
    10,
    0
   ],
-  "Journalisten": [
-   10,
-   4
-  ],
-  "Kampanje": [
-   37,
-   7
-  ],
   "Pixalate (leverandør)": [
    6,
    1
@@ -108,8 +96,20 @@
  },
  "fejl": [
   [
+   "Adtech Today",
+   "kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\\n<html lang=\"en\">\\n<head>\\n'"
+  ],
+  [
    "Search Engine Land",
    "HTTPError: HTTP Error 403: Forbidden"
+  ],
+  [
+   "Journalisten",
+   "RemoteDisconnected: Remote end closed connection without response"
+  ],
+  [
+   "Kampanje",
+   "kunne ikke læses: not well-formed (invalid token): line 7, column 22; starter med b'<!DOCTYPE html>\\n<html>\\n    <head>\\n      '"
   ]
  ]
 }
