@@ -1,7 +1,7 @@
 # Ad tech-feeds
 date: 2026-12-30
-generated: 2026-12-30 10:23
-window_from: 2026-12-29 06:23
+generated: 2026-12-30 10:53
+window_from: 2026-12-29 06:53
 items: 129
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
@@ -22,6 +22,17 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 30/12 07:56 | Húmido, Raw or Reheated? 2027’s Ad Tech Cake | https://www.exchangewire.com/blog/2026/12/30/humido-raw-or-reheated-2027s-ad-tech-cake/ | Chocolate sponge and ad tech? Shirley Marschall sees out the year…
 
 ## PPC Land
+- 30/12 10:50 | Vendor product | https://ppc.land/vendor-product/
+- 30/12 10:49 | Audience research | https://ppc.land/audience-research/
+- 30/12 10:46 | Matched control group | https://ppc.land/matched-control-group/
+- 30/12 10:45 | Asadora | https://ppc.land/asadora/
+- 30/12 10:44 | Accelerated chart ratio | https://ppc.land/accelerated-chart-ratio/
+- 30/12 10:42 | Chart-equivalent sales | https://ppc.land/chart-equivalent-sales/
+- 30/12 10:41 | Elliptic curve cryptography | https://ppc.land/elliptic-curve-cryptography/
+- 30/12 10:39 | Image survey | https://ppc.land/image-survey/
+- 30/12 10:32 | Online survey panel | https://ppc.land/online-survey-panel/
+- 30/12 10:29 | Margin of error | https://ppc.land/margin-of-error/
+- 30/12 10:27 | Stock photo testimonial | https://ppc.land/stock-photo-testimonial/
 - 30/12 10:13 | Early termination fee | https://ppc.land/early-termination-fee/
 - 30/12 10:12 | Late payment | https://ppc.land/late-payment/
 - 30/12 10:10 | Fail-closed | https://ppc.land/fail-closed/
@@ -111,17 +122,6 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 29/12 19:52 | Chapter 11 plan | https://ppc.land/chapter-11-plan/
 - 29/12 19:51 | Money-back guarantee | https://ppc.land/money-back-guarantee/
 - 29/12 19:48 | Choice experiment | https://ppc.land/choice-experiment/
-- 29/12 19:47 | Credential stuffing | https://ppc.land/credential-stuffing/
-- 29/12 19:45 | Reminder notice | https://ppc.land/reminder-notice/
-- 29/12 19:43 | Ad inspector | https://ppc.land/ad-inspector/
-- 29/12 19:42 | Limited release | https://ppc.land/limited-release/
-- 29/12 19:40 | Per-theater average | https://ppc.land/per-theater-average/
-- 29/12 19:39 | Canada puts a clock on TV channel fights. It has yet to start ticking | https://ppc.land/canada-puts-a-clock-on-tv-channel-fights-it-has-yet-to-start-ticking/
-- 29/12 19:38 | Criteo has 114 data partners. A Dutch foundation would leave it 18 | https://ppc.land/criteo-has-114-data-partners-a-dutch-foundation-would-leave-it-18/
-- 29/12 19:35 | Flatiron School said 86% got jobs. New York asked: 86% of whom? | https://ppc.land/flatiron-school-said-86-got-jobs-new-york-asked-86-of-whom/
-- 29/12 18:04 | A hospital group's login said "or" instead of "and". The bill is $7 million | https://ppc.land/a-hospital-groups-login-said-or-instead-of-and-the-bill-is-7-million/
-- 29/12 18:03 | UK will make 13 platforms preserve a child's data after a death | https://ppc.land/uk-will-make-13-platforms-preserve-a-childs-data-after-a-death/
-- 29/12 18:01 | Shields Health Care owes $1.95m over a breach. It pays $500,000 for now | https://ppc.land/shields-health-care-owes-1-95m-over-a-breach-it-pays-500-000-for-now/
 
 ## The Current
 - 29/12 12:00 | Why a marketplace approach to data can deliver better results | https://www.thecurrent.com/opinion/op-ed-evan-fjeld-data-marketplace-better-results
@@ -156,7 +156,7 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 29/12 12:51 | - Er du svak i faget, vil KI synliggjøre hvor svak du er | https://www.kampanje.com/kommentar/er-du-svak-i-faget-vil-ki-synliggjore-hvor-svak-du-er/1052590 | - En gjest i podcasten Professoren & Praktikern sa det slik: KI er som en forsterker, skriver Alf B. Bendixen i denne kommentaren.
 - 29/12 09:43 | Harry Potter-serien satte seerrekord for HBO | https://www.kampanje.com/premium/harry-potter-serien-satte-seerrekord-for-hbo/1052564 | Premieren på HBOs nye serie «Harry Potter og de vises stein» trakk 46,8 millioner seere i julehelgen, ifølge HBO.
 - 29/12 09:20 | Avslutter byråsamarbeid etter 16 år: - Vemodig | https://www.kampanje.com/premium/avslutter-byrasamarbeid-etter-16-ar-vemodig/1052540 | Seks byråer kjemper om Solos gunst og reklamekontoen som er i spill.
-- 29/12 09:10 | - En av verdens mest ikoniske merkevarer | https://www.kampanje.com/premium/fra-eiendom-til-frityrkylling-en-av-verdens-mest-ikoniske-merkevarer/1050984 | Katrin Sundal har byttet ut bolig med hurtigmat og er dagens gjest i Sju slag.
+- 29/12 09:10 | Fra eiendom til frityrkylling: - En av verdens mest ikoniske merkevarer | https://www.kampanje.com/premium/fra-eiendom-til-frityrkylling-en-av-verdens-mest-ikoniske-merkevarer/1050984 | Katrin Sundal har byttet ut bolig med hurtigmat og er dagens gjest i Sju slag.
 
 ## Ændringer på sider uden feed
 ### tipsheet.ai arkiv (https://tipsheet.ai/archive/)
