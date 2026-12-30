@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-30
-generated: 2026-12-30 09:30
-window_from: 2026-12-29 05:30
-items: 113
-ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Journalisten (RemoteDisconnected: Remote end closed connection without response); Kampanje (HTTPError: HTTP Error 403: Forbidden)
+generated: 2026-12-30 10:23
+window_from: 2026-12-29 06:23
+items: 129
+ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 
@@ -14,8 +14,6 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 ## Digiday
 - 30/12 06:01 | OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future | https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?
 - 30/12 06:01 | In 2027, the creator economy will redraw lines around AI | https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.
-- 29/12 06:01 | Here are the biggest moments in AI for publishers across 2026 | https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | From AI licensing deals to Google search changes, these were the biggest moments that reshaped publishers’ relationship with AI in 2026.
-- 29/12 06:01 | With tech as an equalizer, how will independent agencies compete with holdcos in 2027? | https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Independent media agencies have multiple avenues to hold their ground, or maybe even gain ground, on holdcos. Will they eventually end up hurting each other?
 
 ## AdTechRadar
 - 29/12 16:28 | X Updates X Ads MCP to Let AI Agents Run Campaigns | https://adtechradar.com/2026/12/29/x-ads-mcp-ai-agents/ | Advertisers can now run X ads directly from their preferred AI agents. Yesterday, X announced an update to…
@@ -24,6 +22,27 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 30/12 07:56 | Húmido, Raw or Reheated? 2027’s Ad Tech Cake | https://www.exchangewire.com/blog/2026/12/30/humido-raw-or-reheated-2027s-ad-tech-cake/ | Chocolate sponge and ad tech? Shirley Marschall sees out the year…
 
 ## PPC Land
+- 30/12 10:13 | Early termination fee | https://ppc.land/early-termination-fee/
+- 30/12 10:12 | Late payment | https://ppc.land/late-payment/
+- 30/12 10:10 | Fail-closed | https://ppc.land/fail-closed/
+- 30/12 10:08 | Assurance of discontinuance | https://ppc.land/assurance-of-discontinuance/
+- 30/12 10:07 | Surcharge order | https://ppc.land/surcharge-order/
+- 30/12 10:04 | Virtual data room | https://ppc.land/virtual-data-room/
+- 30/12 10:03 | Hardness assumption | https://ppc.land/hardness-assumption/
+- 30/12 10:02 | Virtual browser | https://ppc.land/virtual-browser/
+- 30/12 10:00 | Cryptanalysis | https://ppc.land/cryptanalysis/
+- 30/12 09:57 | Seller compliance documents | https://ppc.land/seller-compliance-documents/
+- 30/12 09:56 | Model checkpoint | https://ppc.land/model-checkpoint/
+- 30/12 09:54 | Affiliate service provider | https://ppc.land/affiliate-service-provider/
+- 30/12 09:53 | Consensus estimates | https://ppc.land/consensus-estimates/
+- 30/12 09:51 | Florida Security of Communications Act | https://ppc.land/florida-security-of-communications-act/
+- 30/12 09:49 | Net working capital | https://ppc.land/net-working-capital/
+- 30/12 09:48 | Game: Live broadcasts still sell what a skip button cannot reach | https://ppc.land/game-live-broadcasts-still-sell-what-a-skip-button-cannot-reach/
+- 30/12 09:46 | Enterprise value | https://ppc.land/enterprise-value/
+- 30/12 09:44 | Term loan | https://ppc.land/term-loan/
+- 30/12 09:35 | Crime-tort exception | https://ppc.land/crime-tort-exception/
+- 30/12 09:34 | Poland fines RTV Euro AGD's owner PLN 10m for handing over phones too late | https://ppc.land/poland-fines-rtv-euro-agds-owner-pln-10m-for-handing-over-phones-too-late/
+- 30/12 09:31 | Search a Delta flight and Meta hears about it, lawsuit says. Does the fare? | https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/
 - 30/12 09:28 | FleetCor sold savings by the gallon. It will pay back $100m | https://ppc.land/fleetcor-sold-savings-by-the-gallon-it-will-pay-back-100m/
 - 30/12 09:25 | Avatar Legends' new fighter waited 5,000 years. He was free for one week | https://ppc.land/avatar-legends-new-fighter-waited-5-000-years-he-was-free-for-one-week/
 - 30/12 08:28 | Gemini code was copied from Google at Christmas. The key: a staff credential | https://ppc.land/gemini-code-was-copied-from-google-at-christmas-the-key-a-staff-credential/
@@ -103,38 +122,41 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 29/12 18:04 | A hospital group's login said "or" instead of "and". The bill is $7 million | https://ppc.land/a-hospital-groups-login-said-or-instead-of-and-the-bill-is-7-million/
 - 29/12 18:03 | UK will make 13 platforms preserve a child's data after a death | https://ppc.land/uk-will-make-13-platforms-preserve-a-childs-data-after-a-death/
 - 29/12 18:01 | Shields Health Care owes $1.95m over a breach. It pays $500,000 for now | https://ppc.land/shields-health-care-owes-1-95m-over-a-breach-it-pays-500-000-for-now/
-- 29/12 18:00 | Character.AI wants to hold the pen on who gets paid until May 10 | https://ppc.land/character-ai-wants-to-hold-the-pen-on-who-gets-paid-until-may-10/
-- 29/12 17:59 | How a 1% cap on Display became 27% of the bill in Google Ads | https://ppc.land/how-a-1-cap-on-display-became-27-of-the-bill-in-google-ads/
-- 29/12 17:40 | Written information security program | https://ppc.land/written-information-security-program/
-- 29/12 17:38 | Channel performance report | https://ppc.land/channel-performance-report/
-- 29/12 17:37 | Job placement rate | https://ppc.land/job-placement-rate/
-- 29/12 17:35 | Durable medium | https://ppc.land/durable-medium/
-- 29/12 17:32 | Ancillary service | https://ppc.land/ancillary-service/
-- 29/12 17:30 | AI washing | https://ppc.land/ai-washing/
-- 29/12 17:29 | Sandbox escape | https://ppc.land/sandbox-escape/
-- 29/12 17:27 | Acast's board wins power to issue up to 10% more shares to pay for deals | https://ppc.land/acasts-board-wins-power-to-issue-up-to-10-more-shares-to-pay-for-deals/
-- 29/12 17:26 | Records of processing activities | https://ppc.land/records-of-processing-activities/
-- 29/12 17:25 | Hashed identifier | https://ppc.land/hashed-identifier/
-- 29/12 17:24 | Message Trace | https://ppc.land/message-trace/
-- 29/12 17:22 | Small mid-cap enterprise | https://ppc.land/small-mid-cap-enterprise/
-- 29/12 17:21 | Data platform | https://ppc.land/data-platform/
-- 29/12 17:20 | Email metadata | https://ppc.land/email-metadata/
-- 29/12 17:18 | Binding corporate rules | https://ppc.land/binding-corporate-rules/
-- 29/12 17:16 | Storage limitation | https://ppc.land/storage-limitation/
-- 29/12 17:15 | MUBI's war film Coward opened to $38,127 in the US. Germany is next | https://ppc.land/mubis-war-film-coward-opened-to-38-127-in-the-us-germany-is-next/
-- 29/12 17:14 | Supervisory authority | https://ppc.land/supervisory-authority/
-- 29/12 17:12 | Transfer impact assessment | https://ppc.land/transfer-impact-assessment/
 
 ## The Current
 - 29/12 12:00 | Why a marketplace approach to data can deliver better results | https://www.thecurrent.com/opinion/op-ed-evan-fjeld-data-marketplace-better-results
 
+## Adtech Today
+- 29/12 19:33 | NCPCR Proposes Stricter Digital Safety Rules for Children on Social Media and Gaming Platforms | https://adtechtoday.com/ncpcr-proposes-stricter-digital-safety-rules-for-children-on-social-media-and-gaming-platforms/ | The National Commission for Protection of Child Rights (NCPCR) has proposed new guidelines to regulate children’s access to social media, online gaming and other digital services in India. The draft…
+- 29/12 19:23 | Stellantis Appoints Harsh Chopra as APAC Brand Lead for Citroën and DS | https://adtechtoday.com/stellantis-appoints-harsh-chopra-as-apac-brand-lead-for-citroen-and-ds/ | Stellantis has elevated Harsh Chopra to Brand Lead, Asia Pacific for Citroën and DS, expanding his responsibilities beyond the Indian market. He will continue in his existing position as India Head…
+- 29/12 19:08 | Gemini Can Now Pause Google Ads Campaigns and Change Budgets | https://adtechtoday.com/gemini-can-now-pause-google-ads-campaigns-and-change-budgets/ | Google has expanded the capabilities of its Gemini app by allowing users of eligible Google Ads accounts to pause or resume campaigns and adjust daily budgets directly through the AI assistant. The…
+- 29/12 18:54 | SEBI Tightens Advertising Rules for Online Bond Platforms | https://adtechtoday.com/sebi-tightens-advertising-rules-for-online-bond-platforms/ | The Securities and Exchange Board of India (SEBI) has introduced stricter advertising requirements for Online Bond Platform Providers (OBPPs), making risk warnings and detailed disclosures mandatory…
+- 29/12 18:21 | Britannia Appoints Sonny Iqbal as Independent Director After 99.72% Approval | https://adtechtoday.com/britannia-appoints-sonny-iqbal-as-independent-director-after-99-72-approval/ | Britannia Industries has secured shareholder approval for the appointment of Sonny Iqbal as a Non-Executive Independent Director, with 99.72% of votes cast in favour of the resolution. The postal…
+- 29/12 12:26 | Battery Smart Names Nikita Malhotra Singh Director of Marketing | https://adtechtoday.com/nikita-malhotra-singh-battery-smart/ | Nikita Malhotra Singh joins Battery Smart as Director – Marketing and Communication, moving from Woodland, where she was VP – Digital and Strategy.
+
 ## tipsheet.ai (tips)
 - 30/12 02:01 | X turns Ads Manager into a chatbot | https://tipsheet.ai/news/x-mcp-grok/ | After introducing its Ads MCP server in August to enable third-party AI agents to buy advertising on X, the SpaceX-owned company is bringing agentic media buying to its own Ads Manager. On Monday,…
-- 29/12 06:01 | CES and NRF 2027 preview: AI and agents | https://tipsheet.ai/events/ces-nrf-preview/ | Two major industry gatherings in January offer an early look at how AI is reshaping advertising, media and commerce. On the calendar: CES – January 6-9, Las Vegas, with related events beginning…
 
 ## Beet.TV
 - 29/12 21:03 | Starcom’s Jacques Du Preez: In the AI Age, Media Buyers Become Orchestrators | https://www.beet.tv/2026/12/starcoms-jacques-du-preez-in-the-ai-age-media-buyers-become-orchestrators.html | LONDON — AI’s first big effect on programmatic buying came in the chores around a campaign. Jacques Du Preez, head of programmatic at Starcom, says that is only the opening step. “The most immediate…
 - 29/12 21:02 | FreeWheel’s McKee: Infatuation with AI Risks Adding to TV’s Complexity | https://www.beet.tv/2026/12/freewheels-mckee-infatuation-with-ai-risks-adding-to-tvs-complexity.html | Can AI untangle a TV advertising stack that years of bolted-on tools helped knot together, or will the industry’s newest enthusiasm simply pile on another layer? The stakes rise as software agents…
+
+## Journalisten
+- 30/12 09:32 | Når Hernán Alfaro rapporterer fra gerningssteder, tæller han skudhullerne i drabsofrene | https://journalisten.dk/naar-hernan-alfaro-rapporterer-fra-gerningssteder-taeller-han-skudhullerne-i-drabsofrene/ | Hernán Alfaro skriver ’blodnyheder’.”Vi rykker ud til drabssager flere gange om dagen,” siger journalisten, mens han kører slalom gennem den tætte eftermiddagstrafik i den mexicanske storby…
+- 30/12 08:25 | Mette Fugl: Kylie Jenner stod for årets mest kiksede SoMe-opslag | https://journalisten.dk/mette-fugl-kylie-jenner-stod-for-aarets-mest-kiksede-some-opslag/ | Hvem var medierne for ukritiske over for?I anledning af Jyllands-Postens interview med Søren Gade rykkede Ulrik Haagerup, Institut for Konstruktiv Journalistik, ud med nøgleord til mediefolket. De…
+- 29/12 15:09 | Natasja Crone: Årets mest gribende øjeblik var mindeordene om Troels Mylenberg | https://journalisten.dk/natasja-crone-aarets-mest-gribende-oejeblik-var-mindeordene-om-troels-mylenberg/ | Hvad var årets mest gribende øjeblik?For mig helt klart de mange mindeord om Troels Mylenberg. Troels var en af mine nærmeste venner gennem 40 år, og vi havde på mange måder en lang, fælles historie.…
+- 29/12 11:11 | Her er årets største AI-bommerter – og tre forklaringer på, hvad der gik galt | https://journalisten.dk/her-er-aarets-stoerste-ai-bommerter-og-tre-forklaringer-paa-hvad-der-gik-galt/ | Mediebranchen har med kunstig intelligens fået en hjælper med superkræfter, så vi kan lave arbejdet hurtigere og gøre produktet bedre.Men ofte ser virkeligheden noget anderledes ud.Der bliver i hvert…
+- 29/12 08:30 | Jens Juul: Mediecheferne kan lære af Kirsten Schwalbes undskyldning | https://journalisten.dk/jens-juul-mediecheferne-kan-laere-af-kirsten-schwalbes-undskyldning/ | Hvem fortjener en krammer efter 2026?Det gør Kirsten Schwalbe, som har skabt høje seertal til TV Midtvest og er midtpunkt for en bestseller. I en alder af 112 år spreder hun kun glæde.Som tak valgte…
+
+## Kampanje
+- 30/12 09:10 | KI-topper kalles inn på teppet | https://www.kampanje.com/premium/ki-topper-kalles-inn-pa-teppet/1052654 | I februar skal lederne for de fem store KI-selskapene grilles av en komité i den amerikanske Kongressen om teknologiens sikkerhetsutfordringer.
+- 30/12 00:53 | Jaktet på Schibsted-sjefen i hele år: - Det har ikke vært vellykket | https://www.kampanje.com/premium/jaktet-pa-schibsted-sjefen-i-hele-ar-det-har-ikke-vaert-vellykket/1052348 | Influencer Halvor Thorsnes er et kjent ansikt i sosiale medier og et veldig kjent fjes i Schibsted-ledelsen. Han er dagens gjest i Sju slag.
+- 30/12 00:37 | TV 2-show vinner PR-kampen | https://www.kampanje.com/premium/tv-2-show-vinner-pr-kampen-lever-videre-utenfor-selve-tv-sendingen/1051670 | På en soleklar førsteplass over de mest omtalte TV-seriene i norske medier finner vi ett av TV 2 s underholdningsflaggskip.
+- 29/12 13:11 | Slakter ny storsatsing fra TV 2 | https://www.kampanje.com/medier/slakter-tv-2s-nye-storsatsing/1052608 | Sammenligner programmet med en billigversjon av «Skal vi danse»
+- 29/12 12:51 | - Er du svak i faget, vil KI synliggjøre hvor svak du er | https://www.kampanje.com/kommentar/er-du-svak-i-faget-vil-ki-synliggjore-hvor-svak-du-er/1052590 | - En gjest i podcasten Professoren & Praktikern sa det slik: KI er som en forsterker, skriver Alf B. Bendixen i denne kommentaren.
+- 29/12 09:43 | Harry Potter-serien satte seerrekord for HBO | https://www.kampanje.com/premium/harry-potter-serien-satte-seerrekord-for-hbo/1052564 | Premieren på HBOs nye serie «Harry Potter og de vises stein» trakk 46,8 millioner seere i julehelgen, ifølge HBO.
+- 29/12 09:20 | Avslutter byråsamarbeid etter 16 år: - Vemodig | https://www.kampanje.com/premium/avslutter-byrasamarbeid-etter-16-ar-vemodig/1052540 | Seks byråer kjemper om Solos gunst og reklamekontoen som er i spill.
+- 29/12 09:10 | - En av verdens mest ikoniske merkevarer | https://www.kampanje.com/premium/fra-eiendom-til-frityrkylling-en-av-verdens-mest-ikoniske-merkevarer/1050984 | Katrin Sundal har byttet ut bolig med hurtigmat og er dagens gjest i Sju slag.
 
 ## Ændringer på sider uden feed
 ### tipsheet.ai arkiv (https://tipsheet.ai/archive/)
