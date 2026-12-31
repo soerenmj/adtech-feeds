@@ -1,15 +1,14 @@
 # Ad tech-feeds
 date: 2026-12-31
-generated: 2026-12-31 10:25
-window_from: 2026-12-30 06:25
-items: 120
+generated: 2026-12-31 10:53
+window_from: 2026-12-30 06:53
+items: 119
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 
 ## AdExchanger
 - 31/12 07:00 | AdExchanger’s Top 10 Comics Of 2026 | https://www.adexchanger.com/comic-strip/adexchangers-top-10-comics-of-2026/ | You’ll sense a theme among many of AdExchanger’s comics over the past year. You guessed it: AI. Over the course of 2026, AI worked its way into nearly every corner of advertising. Ad tech companies…
-- 30/12 06:45 | Classic Episode: AdExchanger Talks #500 With AdTech Therapy’s Jana Meron And Scott Messer | https://www.adexchanger.com/adexchanger-talks/classic-episode-adexchanger-talks-500-with-adtech-therapys-jana-meron-and-scott-messer/ | The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The…
 
 ## Digiday
 - 31/12 06:01 | How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon | https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | 2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes.
