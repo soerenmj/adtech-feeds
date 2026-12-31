@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2026-12-31
-generated: 2026-12-31 09:30
-window_from: 2026-12-30 05:30
-items: 107
-ikke hentet: Adtech Today (kunne ikke læses: mismatched tag: line 93, column 2; starter med b'<!DOCTYPE html>\n<html lang="en">\n<head>\n'); Search Engine Land (HTTPError: HTTP Error 403: Forbidden); Journalisten (RemoteDisconnected: Remote end closed connection without response); Kampanje (HTTPError: HTTP Error 403: Forbidden)
+generated: 2026-12-31 10:25
+window_from: 2026-12-30 06:25
+items: 120
+ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 
@@ -14,8 +14,6 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 ## Digiday
 - 31/12 06:01 | How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon | https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | 2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes.
 - 31/12 06:01 | Why 2026 was the year of branded entertainment | https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Brands chased attention in 2026 with podcasts, micro-series and films as ads lost punch and AI reshaped discovery.
-- 30/12 06:01 | OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future | https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Companies like Profound enjoyed rapid growth as marketers sought answers to zero-click performance. Can they remain necessary?
-- 30/12 06:01 | In 2027, the creator economy will redraw lines around AI | https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.
 
 ## ExchangeWire
 - 30/12 07:56 | Húmido, Raw or Reheated? 2027’s Ad Tech Cake | https://www.exchangewire.com/blog/2026/12/30/humido-raw-or-reheated-2027s-ad-tech-cake/ | Chocolate sponge and ad tech? Shirley Marschall sees out the year…
@@ -121,6 +119,27 @@ bemærk: PPC Land (hele feedet er i vinduet, ældre artikler kan mangle)
 - 30/12 12:15 | An election reminder costs Meta €25m. It has stopped arguing | https://ppc.land/an-election-reminder-costs-meta-eur25m-it-has-stopped-arguing/
 - 30/12 12:12 | Kia left the complaints part out of its privacy policy. Then came the bill | https://ppc.land/kia-left-the-complaints-part-out-of-its-privacy-policy-then-came-the-bill/
 - 30/12 12:10 | Shoprite knew who hacked it. South Africa says customers should too | https://ppc.land/shoprite-knew-who-hacked-it-south-africa-says-customers-should-too/
+
+## Adtech Today
+- 31/12 09:06 | LinkedIn’s New Dashboard Tracks How Your Leaders’ Posts Perform | https://adtechtoday.com/linkedin-dashboard-leaders-posts-premium-company-page/ | Two new Premium Company Page plans let companies measure their executives’ content. We look at what is included and what LinkedIn has not said yet.
+- 31/12 09:05 | Nians Founder Gaurav Kaushik Launches AI Martech Platform MIMZ | https://adtechtoday.com/nians-gaurav-kaushik-mimz-martech-platform/ | The AI-powered platform starts with five applications, from AI search visibility to creator discovery.
+- 30/12 12:26 | ZEE5 Reappoints Diksha Raghani Sachdev as Director of Public Relations | https://adtechtoday.com/zee5-reappoints-diksha-raghani-sachdev-as-director-of-public-relations/ | ZEE5 has brought back Diksha Raghani Sachdev as Director of Public Relations, with the appointment taking effect in December 2026. She returns to the streaming platform after more than two years at…
+- 30/12 12:16 | IndusInd Bank Appoints Hitesh Chaudhari as VP Marketing and Head of Consumer Insights | https://adtechtoday.com/indusind-bank-appoints-hitesh-chaudhari-as-vp-marketing-and-head-of-consumer-insights/ | IndusInd Bank has appointed Hitesh Chaudhari as Vice President – Marketing and Head of Consumer & Market Insights. He joins the bank after nearly nine years at Generali Central Insurance, where he…
+
+## Journalisten
+- 30/12 13:31 | Georg Metz: Årets mest gribende øjeblik var Søren Gades hykleri | https://journalisten.dk/georg-metz-aarets-mest-gribende-oejeblik-var-soeren-gades-hykleri/ | Hvem stod for årets stærkeste kommunikation?Obama i Ohio.Hvad har været årets største WTF-øjeblik?At TV 2 vil undersøge sig selv.Hvad var årets brøler?At Mette Frederiksen ikke holdt kæft over for…
+- 30/12 12:01 | Hvem skal lede TV 2? Skal DR fyre eller hyre? Det mangler vi svar på om mediedanmark i 2027 | https://journalisten.dk/hvem-skal-lede-tv-2-skal-dr-fyre-eller-hyre-det-mangler-vi-svar-paa-om-mediedanmark-i-2027/ | DR – skal alle med videre?Topcheferne har sat deres hold, og politikerne har afleveret deres krav, så nu skal vi se, hvad strategien ’Forskellige sammen’ egentlig betyder i Indre gade og omegn. Mange…
+- 30/12 09:32 | Når Hernán Alfaro rapporterer fra gerningssteder, tæller han skudhullerne i drabsofrene | https://journalisten.dk/naar-hernan-alfaro-rapporterer-fra-gerningssteder-taeller-han-skudhullerne-i-drabsofrene/ | Hernán Alfaro skriver ’blodnyheder’.”Vi rykker ud til drabssager flere gange om dagen,” siger journalisten, mens han kører slalom gennem den tætte eftermiddagstrafik i den mexicanske storby…
+- 30/12 08:25 | Mette Fugl: Kylie Jenner stod for årets mest kiksede SoMe-opslag | https://journalisten.dk/mette-fugl-kylie-jenner-stod-for-aarets-mest-kiksede-some-opslag/ | Hvem var medierne for ukritiske over for?I anledning af Jyllands-Postens interview med Søren Gade rykkede Ulrik Haagerup, Institut for Konstruktiv Journalistik, ud med nøgleord til mediefolket. De…
+
+## Kampanje
+- 31/12 09:47 | - Spent på hva som skjuler seg der | https://www.kampanje.com/premium/spent-pa-hva-som-skjuler-seg-der/1052524 | Dette er nyhetssakene som har gjort mest inntrykk på redaktørene.
+- 31/12 00:48 | Her er årets mest leste saker på Kampanje | https://www.kampanje.com/premium/her-er-arets-mest-leste-saker-pa-kampanje/1052691 | Bli med på vår reise gjennom 2026 på årets siste dag.
+- 30/12 15:34 | - Det er mange veldig gode byråer i toppen av årets Byråprofil | https://www.kampanje.com/premium/det-er-mange-veldig-gode-byraer-i-toppen-av-arets-byraprofil/1052456 | Try og kreativ leder Egil Pay om oppturer og nedturer i årets julespalte Sju slag.
+- 30/12 14:23 | Nesten 100 klager på «24-stjerners julekalender» | https://www.kampanje.com/premium/flere-klager-pa-banning-i-24-stjerners-julekalender/1052726 | Det har kommet inn nesten 100 klager på NRK-programmet.
+- 30/12 12:36 | NRK-tabbe på direkten: - Ikke heldig | https://www.kampanje.com/medier/nrk-tabbe-pa-direkten-ikke-heldig/1052713 | Programlederne trodde de hadde gått av lufta, men sendingen fortsatte å rulle.
+- 30/12 12:12 | Årets største PR-tabber | https://www.kampanje.com/premium/her-er-arets-storste-pr-tabber-respektlost-og-uklokt/1051820 | Dette mener PR-toppene var årets største blemmer.
+- 30/12 09:10 | KI-topper kalles inn på teppet | https://www.kampanje.com/premium/ki-topper-kalles-inn-pa-teppet/1052654 | I februar skal lederne for de fem store KI-selskapene grilles av en komité i den amerikanske Kongressen om teknologiens sikkerhetsutfordringer.
 
 ## Ændringer på sider uden feed
 ### tipsheet.ai arkiv (https://tipsheet.ai/archive/)
