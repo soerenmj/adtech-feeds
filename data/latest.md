@@ -1,9 +1,9 @@
 # Ad tech-feeds
 date: 2027-01-01
-generated: 2027-01-01 10:27
-window_from: 2026-12-31 06:27
-items: 95
-ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
+generated: 2027-01-01 10:53
+window_from: 2026-12-31 06:53
+items: 94
+ikke hentet: AdTechRadar (TimeoutError: The read operation timed out); Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
 bemærk: The Current (feedet var tomt)
 
@@ -13,9 +13,6 @@ bemærk: The Current (feedet var tomt)
 ## Digiday
 - 01/01 06:01 | From agent ads to human loyalty: Publishers make their 2027 bold calls | https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027.
 - 01/01 06:01 | Why indie agencies are handing over their operation to AI agents | https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters.
-
-## AdTechRadar
-- 31/12 18:54 | Eric Seufert Says Agentic Media Buying Adds ‘Minimal’ Value | https://adtechradar.com/2026/12/31/eric-seufert-agentic-media-buying/ | Is agentic media buying overhyped? Mobile Dev Memo analyst and adtech investor Eric Seufert thinks it might be.…
 
 ## PPC Land
 - 01/01 09:39 | 25 workers say AI shaped Meta's layoffs. A judge says they haven't shown it | https://ppc.land/25-workers-say-ai-shaped-metas-layoffs-a-judge-says-they-havent-shown-it/
