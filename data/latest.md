@@ -1,7 +1,7 @@
 # Ad tech-feeds
 date: 2027-01-01
-generated: 2027-01-01 09:29
-window_from: 2026-12-31 05:29
+generated: 2027-01-01 10:27
+window_from: 2026-12-31 06:27
 items: 95
 ikke hentet: Search Engine Land (HTTPError: HTTP Error 403: Forbidden)
 uden datoer: ingen
@@ -13,13 +13,13 @@ bemærk: The Current (feedet var tomt)
 ## Digiday
 - 01/01 06:01 | From agent ads to human loyalty: Publishers make their 2027 bold calls | https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | C-suite execs at WSJ, USA Today, Time, The Economist, The Guardian and more give their bold calls for 2027.
 - 01/01 06:01 | Why indie agencies are handing over their operation to AI agents | https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters.
-- 31/12 06:01 | How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon | https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | 2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes.
-- 31/12 06:01 | Why 2026 was the year of branded entertainment | https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss | Brands chased attention in 2026 with podcasts, micro-series and films as ads lost punch and AI reshaped discovery.
 
 ## AdTechRadar
 - 31/12 18:54 | Eric Seufert Says Agentic Media Buying Adds ‘Minimal’ Value | https://adtechradar.com/2026/12/31/eric-seufert-agentic-media-buying/ | Is agentic media buying overhyped? Mobile Dev Memo analyst and adtech investor Eric Seufert thinks it might be.…
 
 ## PPC Land
+- 01/01 09:39 | 25 workers say AI shaped Meta's layoffs. A judge says they haven't shown it | https://ppc.land/25-workers-say-ai-shaped-metas-layoffs-a-judge-says-they-havent-shown-it/
+- 01/01 09:38 | $100,000 head start on Trump's posts is likely unconstitutional, judge says | https://ppc.land/100-000-head-start-on-trumps-posts-is-likely-unconstitutional-judge-says/
 - 01/01 08:50 | Amazon won't count a display ad on its store until half is on screen | https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/
 - 01/01 08:47 | No grade, no sponsored ad: Amazon's new junk food rule for the UAE | https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae/
 - 01/01 08:45 | Teachers' data left in eight hours. i-Scream Media acted nine months later | https://ppc.land/teachers-data-left-in-eight-hours-i-scream-media-acted-nine-months-later/
